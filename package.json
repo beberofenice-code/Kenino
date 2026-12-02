@@ -1,0 +1,7 @@
+{
+  "name": "kenino-ricksclips-style",
+  "private": true,
+  "type": "module",
+  "description": "Node deps for tools/render.mjs, kit/tools/render.mjs and blender/export.mjs",
+  "dependencies": { "playwright": "^1.49.1" }
+}

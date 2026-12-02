@@ -1,0 +1,41 @@
+# secrets
+.env
+.env.*
+
+# node
+node_modules/
+
+# media outputs (renders live on the PC; test_renders/*.jpg is force-added on purpose)
+frames/
+stills/
+out/
+Rendered/
+*.wav
+*.mp3
+*.mp4
+
+# temp frame sequences / Blender working data
+**/frames/
+**/demo/
+**/data/frames.json
+**/data/cards/
+**/data/tex/
+_a.jpg
+_b.jpg
+f[0-9][0-9][0-9][0-9].jpg
+blender/scene.py
+test_renders/*
+
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+
+# raw caches
+__pycache__/
+*.pyc
+.cache/
+**/cache/
+*.tmp
+.DS_Store
+Thumbs.db
