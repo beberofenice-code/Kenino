@@ -1,6 +1,8 @@
 // Browser side of the Blender export. Needs story.js (your timeline), toon.js (built cast) and textures.js (optional canvas textures).
 import * as T from './toon.js';
-import { TOTAL, SHOTS, XF, shotAt, camAt, dofAt, actorsAt } from './story.js';
+import * as STORY from './story.js';
+const { TOTAL, SHOTS, XF, shotAt, camAt, dofAt, actorsAt } = STORY;
+const propsAt = STORY.propsAt || (() => ({}));   // optional: per-frame 3D prop transforms (set-local), applied in Blender
 import { TEXTURES } from './textures.js';
 const CW = 960, CH = 1600;
 const cv = document.createElement('canvas'); cv.width = CW; cv.height = CH; const g = cv.getContext('2d');
@@ -17,7 +19,7 @@ const state = (f, sid, newCards) => {
       newCards.push([id, cv.toDataURL('image/webp', 0.9)]); }
     out.push({ id, who: JSON.parse(a.key)[0], x: a.x, y: a.y, z: a.z, s: a.s || 1 });
   }
-  return { sid, set: (SHOTS.find((x) => x.id === sid) || {}).set, cam: { pos: C.pos, look: C.look, fov: C.fov, roll: C.roll || 0 }, dof: D, actors: out };
+  return { sid, set: (SHOTS.find((x) => x.id === sid) || {}).set, cam: { pos: C.pos, look: C.look, fov: C.fov, roll: C.roll || 0 }, dof: D, actors: out, props: propsAt(f, sid) };
 };
 // moving dissolve: the last XF frames of a shot also carry the NEXT shot's state; Blender renders both and mixes them
 window.exportFrame = (f) => {

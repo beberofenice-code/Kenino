@@ -14,7 +14,14 @@ def apply(f, st):
     for o_ in NOCEIL: o_.hide_render = True
     c_, s_, e_, col_ = SET_LOOK[setname]; bg.inputs[0].default_value = hexc(c_); bg.inputs[1].default_value = s_; sun.data.energy = e_; sun.data.color = col_
     sx = SET_X[setname]; fill.location = (sx, -9, 4); FXG.location = (sx, 0, 0)
-    animate_sets(f, setname)
+    PR = st.get('props') or {}
+    for k_, v_ in PR.items():          # generic prop transforms from story.propsAt: [x, y, z, rx, ry, rz, scale, alpha]
+        o_ = PROP.get(k_)
+        if o_ is None or not isinstance(v_, list): continue
+        o_.location = v_[0:3]; o_.rotation_euler = (v_[3], v_[4], v_[5]) if len(v_) >= 6 else o_.rotation_euler
+        sc_ = v_[6] if len(v_) > 6 else 1.0; o_.scale = (max(sc_, 1e-4),) * 3; show(o_, sc_ > 1e-3)
+        if len(v_) > 7 and o_.active_material: set_alpha(o_.active_material, v_[7])
+    animate_sets(f, setname, PR)
     C = st['cam']; cam.location = B(C['pos']); d = B(C['look']) - B(C['pos'])
     q = d.to_track_quat('-Z', 'Y'); q = q @ Quaternion((0, 0, 1), math.radians(C.get('roll', 0))); cam.rotation_mode = 'QUATERNION'; cam.rotation_quaternion = q
     camd.angle_y = math.radians(C['fov'])
