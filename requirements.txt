@@ -1,0 +1,7 @@
+# Python deps for tools/ (tts, tighten_voice, timing, captions, sheet, study/) — pip install -r requirements.txt
+numpy
+pillow
+scipy
+soundfile
+faster-whisper>=1.1
+av>=14,<16   # PyAV 16+ breaks faster-whisper's decode_audio (open() got an unexpected keyword 'metadata_errors')
