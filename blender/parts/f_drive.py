@@ -1,69 +1,198 @@
-# Blender stage, part 6: the per-frame driver. Reads data/frames.json (exported from your story.js in the browser),
-# shows the right set, moves the camera, places the character cards, renders, and mixes dissolves. Resumable.
-def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
+# Blender stage, part 6: the per-frame driver. Reads data/frames.json (exported from story.js),
+# shows the active set, applies lighting mood presets (with per-frame/CLI mood override),
+# animates sets & clue spotlight highlights, drives camera/DOF/rigs, places grounded character
+# cards, renders, and mixes moving dissolves. Resumable.
+import time
+
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
 def show(o, v):
     o.hide_render = not v
-    for c in o.children_recursive: c.hide_render = not v
-for o_ in FXG.children_recursive: o_.hide_render = True          # FX start hidden; reveal them in animate_sets
-NOCEIL = [o for o in S.objects if o.name.startswith('NOCEIL')]   # ceilings stay open so the camera can look in
-CS = 1.3
+    for c in o.children_recursive:
+        c.hide_render = not v
+
+for o_ in FXG.children_recursive:
+    o_.hide_render = True          # FX start hidden; reveal them in animate_sets
+NOCEIL = [o for o in S.objects if o.name.startswith('NOCEIL')]   # ceilings stay open so camera can look in
+CS = 1.28
 IMG_CACHE = {}
+
+def _resolve_card_path(actor):
+    if 'path' in actor and actor['path']:
+        p = actor['path']
+        return p if os.path.isabs(p) else os.path.join(DATA, p)
+    for ext in ('.webp', '.png'):
+        p = os.path.join(DATA, 'cards', f"c{actor['id']}{ext}")
+        if os.path.exists(p):
+            return p
+    return os.path.join(DATA, 'cards', f"c{actor['id']}.webp")
+
 def apply(f, st):
     setname = st.get('set') or st['sid']
-    for k_, g_ in SETS.items(): show(g_, k_ == setname)
-    for o_ in NOCEIL: o_.hide_render = True
-    c_, s_, e_, col_ = SET_LOOK[setname]; bg.inputs[0].default_value = hexc(c_); bg.inputs[1].default_value = s_; sun.data.energy = e_; sun.data.color = col_
-    sx = SET_X[setname]; fill.location = (sx, -9, 4); FXG.location = (sx, 0, 0)
+    for k_, g_ in SETS.items():
+        show(g_, k_ == setname)
+    for o_ in NOCEIL:
+        o_.hide_render = True
+
+    sx = SET_X[setname]
+    FXG.location = (sx, 0, 0)
+
+    # Apply lighting mood preset: CLI --mood > per-frame 'mood'/'lighting' > SET_LOOK[setname]
+    look_spec = MOOD_OVERRIDE if MOOD_OVERRIDE else (st.get('mood') or st.get('lighting') or SET_LOOK[setname])
+    apply_lighting_preset(look_spec, set_x=sx, overrides=st.get('mood_overrides'))
+
+    # Generic per-frame 3D prop transforms from story.propsAt: [x, y, z, rx, ry, rz, scale, alpha]
     PR = st.get('props') or {}
-    for k_, v_ in PR.items():          # generic prop transforms from story.propsAt: [x, y, z, rx, ry, rz, scale, alpha]
+    for k_, v_ in PR.items():
         o_ = PROP.get(k_)
-        if o_ is None or not isinstance(v_, list): continue
-        o_.location = v_[0:3]; o_.rotation_euler = (v_[3], v_[4], v_[5]) if len(v_) >= 6 else o_.rotation_euler
-        sc_ = v_[6] if len(v_) > 6 else 1.0; o_.scale = (max(sc_, 1e-4),) * 3; show(o_, sc_ > 1e-3)
-        if len(v_) > 7 and o_.active_material: set_alpha(o_.active_material, v_[7])
+        if o_ is None or not isinstance(v_, list):
+            continue
+        o_.location = v_[0:3]
+        if len(v_) >= 6:
+            o_.rotation_euler = (v_[3], v_[4], v_[5])
+        sc_ = v_[6] if len(v_) > 6 else 1.0
+        o_.scale = (max(sc_, 1e-4),) * 3
+        show(o_, sc_ > 1e-3)
+        if len(v_) > 7 and o_.active_material:
+            set_alpha(o_.active_material, v_[7])
+
     animate_sets(f, setname, PR)
-    C = st['cam']; cam.location = B(C['pos']); d = B(C['look']) - B(C['pos'])
-    q = d.to_track_quat('-Z', 'Y'); q = q @ Quaternion((0, 0, 1), math.radians(C.get('roll', 0))); cam.rotation_mode = 'QUATERNION'; cam.rotation_quaternion = q
+
+    # Optional per-frame reveal clue highlight & dynamic spotlight control
+    clue_cfg = st.get('clue')
+    if isinstance(clue_cfg, dict):
+        if 'name' in clue_cfg:
+            set_clue_glow(clue_cfg['name'], strength=clue_cfg.get('glow', 1.0), visible=clue_cfg.get('visible', True), frame=f)
+        if 'spot_target' in clue_cfg:
+            set_clue_spotlight(
+                clue_cfg['spot_target'],
+                height=clue_cfg.get('height', 3.0),
+                energy=clue_cfg.get('spot_energy', 320.0),
+                color=clue_cfg.get('color', '#ffd859'),
+                cone_deg=clue_cfg.get('cone_deg', 34.0),
+                visible=clue_cfg.get('visible', True),
+            )
+        else:
+            set_clue_spotlight((0, 0, 0), visible=False)
+    else:
+        set_clue_spotlight((0, 0, 0), visible=False)
+
+    # Camera transform (direct 'cam' or declarative eased 'cam_rig')
+    C = cam_eval_rig(f, st['cam_rig']) if 'cam_rig' in st else st['cam']
+    cam.location = B(C['pos'])
+    d = B(C['look']) - B(C['pos'])
+    q = d.to_track_quat('-Z', 'Y')
+    q = q @ Quaternion((0, 0, 1), math.radians(C.get('roll', 0.0)))
+    cam.rotation_mode = 'QUATERNION'
+    cam.rotation_quaternion = q
     camd.angle_y = math.radians(C['fov'])
-    D = st.get('dof', {'focus': 6, 'cinf': 0}); camd.dof.focus_distance = D['focus']; camd.dof.aperture_fstop = 2.2 if D.get('cinf', 0) > 5 else 4.5
+
+    # Subtle Depth of Field keeping hero characters & props tack-sharp while softening background
+    D = st.get('dof') or {'focus': 6.0, 'cinf': 0.0}
+    apply_dof(
+        focus_dist=D.get('focus', 6.0),
+        fstop=D.get('fstop'),
+        cinf=D.get('cinf', 0.0),
+        enabled=D.get('enabled', True),
+    )
+
+    # 2D cartoon character cards (billboarded to camera, with grounded foot contact shadow discs)
     used = set()
-    for i, a in enumerate(st['actors']):
-        o = get_card(i); show(o, True); o.location = (a['x'], a['y'], a['z']); o.scale = (a['s'] * CS,) * 3
-        o.rotation_euler = (0, math.atan2(C['pos'][0] - a['x'], C['pos'][2] - a['z']), 0)
-        path = os.path.join(DATA, 'cards', f"c{a['id']}.webp")
-        if path not in IMG_CACHE: IMG_CACHE[path] = bpy.data.images.load(path, check_existing=True)
-        o.active_material.node_tree.nodes['IMG'].image = IMG_CACHE[path]; used.add(path)
-    for j in range(len(st['actors']), len(CARDS)): show(CARDS[j], False)
+    actors = st.get('actors') or []
+    for i, a in enumerate(actors):
+        o = get_card(i)
+        co = get_card_contact(i)
+        show(o, True)
+        show(co, a.get('contact', True))
+        ax, ay, az = float(a['x']), float(a['y']), float(a['z'])
+        asc = float(a.get('s', 1.0))
+        o.location = (ax, ay, az)
+        o.scale = (asc * CS,) * 3
+        yaw = math.atan2(C['pos'][0] - ax, C['pos'][2] - az)
+        o.rotation_euler = (0.0, yaw, 0.0)
+        # Keep contact shadow slightly above the surface under the character's feet
+        co.location = (ax, ay + 0.004, az)
+        co.scale = (asc * 1.05, asc * 1.05, 1.0)
+        co.rotation_euler = (-P2, 0.0, yaw)
+        path = _resolve_card_path(a)
+        if path not in IMG_CACHE:
+            IMG_CACHE[path] = bpy.data.images.load(path, check_existing=True)
+        o.active_material.node_tree.nodes['IMG'].image = IMG_CACHE[path]
+        used.add(path)
+    for j in range(len(actors), len(CARDS)):
+        show(CARDS[j], False)
+        show(CARD_CONTACTS[j], False)
     return used
-if DEMO:   # no browser export: a slow orbit over each example set, 3 stills each
-    FRAMES = []
-    for k, (name, x0) in enumerate(SET_X.items()):
-        for j, u in enumerate((0.0, 0.5, 1.0)):
-            a = math.radians(-25 + 50 * u)
-            FRAMES.append({'f': k * 3 + j, 'sid': name, 'set': name, 'actors': [], 'dof': {'focus': 7, 'cinf': 0},
-                           'cam': {'pos': [x0 + 7 * math.sin(a), 2.0, 7 * math.cos(a) - 1], 'look': [x0, 1.4, -3], 'fov': 50, 'roll': 0}})
+
+if DEMO:   # no browser export: showcase morning_crisp street, golden_hour street + clue, and moody_interior study
+    FRAMES = [
+        {
+            'f': 0, 'sid': 'street_morning', 'set': 'street', 'mood': 'morning_crisp', 'actors': [],
+            'dof': {'focus': 8.2, 'fstop': 4.8},
+            'cam': {'pos': [2.45, 1.54, 7.75], 'look': [-0.30, 2.90, -2.20], 'fov': 56, 'roll': 0.0},
+        },
+        {
+            'f': 1, 'sid': 'street_golden', 'set': 'street', 'mood': 'golden_hour', 'actors': [],
+            'props': {'clue_glow': 1.25},
+            'dof': {'focus': 8.2, 'fstop': 4.4},
+            'cam': {'pos': [2.45, 1.54, 7.75], 'look': [-0.30, 2.90, -2.20], 'fov': 56, 'roll': 0.0},
+        },
+        {
+            'f': 2, 'sid': 'street_wide', 'set': 'street', 'mood': 'morning_crisp', 'actors': [],
+            'dof': {'focus': 8.0, 'fstop': 5.6},
+            'cam': {'pos': [-3.8, 2.2, 6.8], 'look': [0.8, 1.9, -2.5], 'fov': 50, 'roll': -1.0},
+        },
+    ]
+    if 'study' in SET_X:
+        sx_s = SET_X['study']
+        FRAMES.append({
+            'f': 3, 'sid': 'study_moody', 'set': 'study', 'mood': 'moody_interior', 'actors': [],
+            'dof': {'focus': 4.4, 'fstop': 2.8},
+            'cam': {'pos': [sx_s + 1.4, 1.65, 2.6], 'look': [sx_s, 1.35, -1.6], 'fov': 46, 'roll': 0.0},
+        })
     FR = [fr['f'] for fr in FRAMES]
-import time
+
 BYF = {fr['f']: fr for fr in FRAMES}
-def render_to(p): S.render.filepath = p; bpy.ops.render.render(write_still=True)
+def render_to(p):
+    S.render.filepath = p
+    bpy.ops.render.render(write_still=True)
+
 def mix(pa, pb, w, outp):
     import numpy as np
-    A = bpy.data.images.load(pa); Bi = bpy.data.images.load(pb); n = A.size[0] * A.size[1] * 4
-    a = np.empty(n, np.float32); b = np.empty(n, np.float32); A.pixels.foreach_get(a); Bi.pixels.foreach_get(b)
-    A.pixels.foreach_set(a * (1 - w) + b * w); A.save_render(outp, scene=S)
-    bpy.data.images.remove(A); bpy.data.images.remove(Bi)
-t0 = time.time(); n = 0
+    A = bpy.data.images.load(pa)
+    Bi = bpy.data.images.load(pb)
+    n = A.size[0] * A.size[1] * 4
+    a = np.empty(n, np.float32)
+    b = np.empty(n, np.float32)
+    A.pixels.foreach_get(a)
+    Bi.pixels.foreach_get(b)
+    A.pixels.foreach_set(a * (1.0 - w) + b * w)
+    A.save_render(outp, scene=S)
+    bpy.data.images.remove(A)
+    bpy.data.images.remove(Bi)
+
+t0 = time.time()
+n = 0
 for f in FR:
     outp = os.path.join(OUT, f'f{f:04d}.jpg')
-    if RESUME and os.path.exists(outp): continue
-    fr = BYF[f]; S.frame_set(f)
+    if RESUME and os.path.exists(outp):
+        continue
+    fr = BYF[f]
+    S.frame_set(f)
     used = apply(f, fr)
     if 'blend' in fr:     # moving dissolve between shots: render both states and mix
         ta, tb = os.path.join(OUT, '_a.jpg'), os.path.join(OUT, '_b.jpg')
-        render_to(ta); used |= apply(f, fr['blend']); render_to(tb); mix(ta, tb, fr['blend']['w'], outp)
-    else: render_to(outp)
+        render_to(ta)
+        used |= apply(f, fr['blend'])
+        render_to(tb)
+        mix(ta, tb, fr['blend']['w'], outp)
+    else:
+        render_to(outp)
     for pth in list(IMG_CACHE):
-        if pth not in used: bpy.data.images.remove(IMG_CACHE.pop(pth))
+        if pth not in used:
+            bpy.data.images.remove(IMG_CACHE.pop(pth))
     n += 1
-    if n % 25 == 0: print(f'frame {f}  avg {(time.time() - t0) / n:.2f} s/frame', flush=True)
+    if n % 25 == 0:
+        print(f'frame {f}  avg {(time.time() - t0) / n:.2f} s/frame', flush=True)
 print(f'done {n} frames, {(time.time() - t0) / max(n, 1):.2f} s/frame')
