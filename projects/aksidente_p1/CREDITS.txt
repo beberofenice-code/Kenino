@@ -1,0 +1,6 @@
+Music / SFX log - aksidente_p1 (Part 1)
+Music (Mixkit Free License, no attribution required):
+  - "Owies Ukulele" (Mixkit #1072) - street story, 0-5.3 s and 8.4-37.3 s
+  - "Forest Treasure" (Mixkit #138) - other world, 5.1-8.6 s and 37.6 s-end
+Ambience: Mixkit street ambience, crickets.  SFX: 66 Mixkit hits (Raw/sfx/), 9.6 per 10 s.
+Voice: ElevenLabs v4, voice "Peter", one take.
