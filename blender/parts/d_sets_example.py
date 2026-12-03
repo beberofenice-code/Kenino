@@ -4,6 +4,7 @@
 SETS = {}            # name -> group (shown only while a shot uses it)
 SET_X = {}           # name -> x offset (must match SET in your story.js)
 SET_LOOK = {}        # name -> (sky colour, sky strength, sun energy, sun colour)
+PROP = {}            # name -> object moved by story.propsAt (set-local coords, three.js axes)
 
 # ---------- town street ----------
 SET_X['street'] = 0; ST = grp('set_street', (0, 0, 0)); SETS['street'] = ST
@@ -43,7 +44,7 @@ desk(SD, 0, -1.6)
 lamp(SD, 0, 2.6, -1.0, energy=220); lamp(SD, -3, 2.4, -2.5, energy=120); lamp(SD, 3, 2.4, -2.5, energy=120)
 obj('globe', g_sphere(0.22, 18, 12), mat_toon('#3f86c9', 0.4), (0.3, 0.95, -1.6), parent=SD, ink=0.006, smooth=True)
 
-def animate_sets(f, setname):
+def animate_sets(f, setname, props=None):
     """Per-frame life for each set (call every frame). Keep something moving in every shot."""
     if setname == 'street':
         for i, c in enumerate(CLOUDS): c.location = ((-14 + i * 6) + f * 0.01, c.location[1], c.location[2])

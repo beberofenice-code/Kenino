@@ -39,3 +39,5 @@ __pycache__/
 *.tmp
 .DS_Store
 Thumbs.db
+# per-project render work dirs (staged copies, exported frames, stills, proxies)
+projects/*/Claude/blender/
