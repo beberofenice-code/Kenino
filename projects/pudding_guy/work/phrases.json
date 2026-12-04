@@ -1,0 +1,339 @@
+{
+ "duration": 68.786188,
+ "frames30": 2064,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.06308
+  ],
+  [
+   1.2315,
+   2.83871
+  ],
+  [
+   3.31873,
+   5.28535
+  ],
+  [
+   5.5596,
+   7.08137
+  ],
+  [
+   7.33777,
+   10.1102
+  ],
+  [
+   10.4603,
+   16.0074
+  ],
+  [
+   16.1464,
+   17.4565
+  ],
+  [
+   17.628,
+   18.0562
+  ],
+  [
+   18.2335,
+   19.1745
+  ],
+  [
+   19.3165,
+   21.6524
+  ],
+  [
+   21.8453,
+   22.4088
+  ],
+  [
+   22.8256,
+   23.5207
+  ],
+  [
+   23.7978,
+   24.5041
+  ],
+  [
+   24.7633,
+   25.4529
+  ],
+  [
+   25.7542,
+   27.6156
+  ],
+  [
+   27.7985,
+   28.866
+  ],
+  [
+   29.0221,
+   29.6743
+  ],
+  [
+   29.9882,
+   30.6427
+  ],
+  [
+   30.7662,
+   32.9945
+  ],
+  [
+   33.2124,
+   35.0353
+  ],
+  [
+   35.3161,
+   36.1558
+  ],
+  [
+   36.3963,
+   38.8835
+  ],
+  [
+   39.2194,
+   39.4256
+  ],
+  [
+   39.6136,
+   41.6774
+  ],
+  [
+   41.9898,
+   45.7318
+  ],
+  [
+   45.8941,
+   47.0704
+  ],
+  [
+   47.2588,
+   50.387
+  ],
+  [
+   50.5876,
+   51.2874
+  ],
+  [
+   51.4756,
+   52.077
+  ],
+  [
+   52.2014,
+   56.3733
+  ],
+  [
+   56.5314,
+   57.5513
+  ],
+  [
+   57.7555,
+   61.8606
+  ],
+  [
+   62.0581,
+   63.7125
+  ],
+  [
+   63.8776,
+   65.5329
+  ],
+  [
+   65.7303,
+   68.5689
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "He buys 12 ,000 cups of chocolate pudding and never eats a single one.",
+   "s": 0.0,
+   "e": 5.14
+  },
+  {
+   "text": "You see,",
+   "s": 5.56,
+   "e": 5.74
+  },
+  {
+   "text": "it's 1999.",
+   "s": 5.96,
+   "e": 6.42
+  },
+  {
+   "text": "Engineer David Phillips is reading a pudding label in aisle seven,",
+   "s": 7.28,
+   "e": 9.98
+  },
+  {
+   "text": "tiny print.",
+   "s": 10.34,
+   "e": 10.86
+  },
+  {
+   "text": "Every 10 barcodes earn 1 ,000 airline miles.",
+   "s": 11.22,
+   "e": 13.8
+  },
+  {
+   "text": "Each cup costs 25 cents.",
+   "s": 14.26,
+   "e": 15.74
+  },
+  {
+   "text": "He does the math on the shopping cart.",
+   "s": 16.18,
+   "e": 17.36
+  },
+  {
+   "text": "Then he empties the shelf.",
+   "s": 17.74,
+   "e": 18.94
+  },
+  {
+   "text": "The cashier squints.",
+   "s": 19.34,
+   "e": 20.18
+  },
+  {
+   "text": "Big dessert night,",
+   "s": 20.58,
+   "e": 21.14
+  },
+  {
+   "text": "huh?",
+   "s": 21.14,
+   "e": 21.44
+  },
+  {
+   "text": "He shrugs.",
+   "s": 21.84,
+   "e": 22.36
+  },
+  {
+   "text": "Why 2K?",
+   "s": 22.86,
+   "e": 23.28
+  },
+  {
+   "text": "The world's ending.",
+   "s": 23.64,
+   "e": 24.3
+  },
+  {
+   "text": "I like chocolate.",
+   "s": 24.8,
+   "e": 25.22
+  },
+  {
+   "text": "Week two,",
+   "s": 25.8,
+   "e": 26.18
+  },
+  {
+   "text": "he hits 10 more stores.",
+   "s": 26.26,
+   "e": 27.24
+  },
+  {
+   "text": "A manager names him,",
+   "s": 27.56,
+   "e": 28.68
+  },
+  {
+   "text": "Pudding Guy.",
+   "s": 28.96,
+   "e": 29.46
+  },
+  {
+   "text": "Kids point.",
+   "s": 29.9,
+   "e": 30.46
+  },
+  {
+   "text": "His trunk sags lower than his reputation.",
+   "s": 30.76,
+   "e": 32.54
+  },
+  {
+   "text": "Then the stack hits the garage ceiling.",
+   "s": 33.24,
+   "e": 34.76
+  },
+  {
+   "text": "Then the living room.",
+   "s": 35.28,
+   "e": 35.98
+  },
+  {
+   "text": "Then 12 ,150 cups.",
+   "s": 36.4,
+   "e": 38.72
+  },
+  {
+   "text": "Wait,",
+   "s": 39.1,
+   "e": 39.3
+  },
+  {
+   "text": "who peels 12 ,000 barcodes?",
+   "s": 39.62,
+   "e": 41.46
+  },
+  {
+   "text": "You see,",
+   "s": 41.94,
+   "e": 42.16
+  },
+  {
+   "text": "he drives every cup to the Salvation Army.",
+   "s": 42.34,
+   "e": 44.18
+  },
+  {
+   "text": "Volunteers peel the labels and they keep all the pudding.",
+   "s": 44.72,
+   "e": 46.86
+  },
+  {
+   "text": "It's like returning bottles for cash,",
+   "s": 47.28,
+   "e": 48.52
+  },
+  {
+   "text": "except the bottles are still full and the cash is airplane.",
+   "s": 48.9,
+   "e": 51.68
+  },
+  {
+   "text": "The airline counts the barcodes 1 .25 million miles.",
+   "s": 52.18,
+   "e": 55.94
+  },
+  {
+   "text": "That's the moon in back.",
+   "s": 56.48,
+   "e": 57.36
+  },
+  {
+   "text": "Twice.",
+   "s": 57.74,
+   "e": 57.86
+  },
+  {
+   "text": "Plus an $815 tax ride off for the pudding he gave away.",
+   "s": 58.5,
+   "e": 61.66
+  },
+  {
+   "text": "$3 ,000 of dessert.",
+   "s": 62.04,
+   "e": 63.5
+  },
+  {
+   "text": "And the guy who never ate one flies first class past every store that laughed.",
+   "s": 63.92,
+   "e": 68.28
+  }
+ ]
+}
