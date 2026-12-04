@@ -1,0 +1,5 @@
+Claude/proxy/
+Claude/*.log
+Claude/stills_v*/
+Claude/blender/
+Claude/sheet_v*.jpg
