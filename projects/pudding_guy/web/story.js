@@ -409,7 +409,7 @@ export const propsAt = (f, sid = shotAt(f).id) => {
       cart_fill: fill,
       fly_cups: id === 'h1' ? 1 : id === 'm2' ? 1 : id === 'h2' ? 0.4 : 0,
       shelf_stock: id === 'm2' ? 1 - ease(u * 1.15) : k > 10 || k < 0 ? 0.08 : 1,
-      label_card: id === 'y3' ? [-0.62, 1.45 + 0.02 * Math.sin(t * 3), -1.42, 0.05, 0.1 * Math.sin(t * 1.5), 0, 0.75 + 0.2 * ease(u)] : id === 'y3b' ? [-0.8, 1.55, -1.45, 0, 0.1, 0, 0.75 * (1 - ease(u))] : HIDE,
+      label_card: id === 'y3' ? [-0.74, 1.45 + 0.02 * Math.sin(t * 3), -1.42, 0.05, 0.1 * Math.sin(t * 1.5), 0, 0.75 + 0.2 * ease(u)] : id === 'y3b' ? [-0.8, 1.55, -1.45, 0, 0.1, 0, 0.75 * (1 - ease(u))] : HIDE,
       planes: id === 'y3b' ? ease(u * 1.3) : 0,
       price_glow: id === 'y4' ? 0.6 + 0.6 * ease(u) + 0.15 * Math.sin(t * 9) : 0,
       label_glow: id === 'y3' ? 0.9 + 0.2 * Math.sin(t * 8) : 0,
