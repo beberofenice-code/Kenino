@@ -335,7 +335,7 @@ PROP['cart'] = MK_CART
 PROP['hero_cup'] = _cup(MK, (0, -30, 0), 1.0)
 PROP['label_card'] = grp('label_card', (0, -30, 0), parent=MK)
 obj('lc', g_rbox(0.6, 0.73, 0.012, r=0.006, seg=1), mat_toon('#f7eedd'), (0, 0, -0.008), parent=PROP['label_card'])
-obj('lcf', g_plane(0.58, 0.71), _mat_screen('label_macro', emit_s=0.55), (0, 0, 0.0), parent=PROP['label_card'], shadow=False)
+obj('lcf', g_plane(0.58, 0.71), mat_tex('label_macro', unlit=True), (0, 0, 0.0), parent=PROP['label_card'], shadow=False)
 MK_LABEL_CLUE = _halo(MK, 'mk_label', (-0.95, 1.0, -1.45), col='#fff2a8', energy=6.0, spot=120.0, scale=0.8, ring_r=0.42)
 MK_FLY = [_cup(MK, (0, -30, 0), 1.1) for _ in range(12)]
 MK_PLANES = [_paper_plane(MK, f'mkp{i}', s=1.0 + (i % 3) * 0.3, col=('#fbfaf4', '#cfe8ff', '#ffe9a8')[i % 3]) for i in range(12)]
@@ -372,7 +372,7 @@ MK_TV = {0: obj('tv0', g_plane(0.72, 0.5), mat_emit('#30405a', s=1.2), (0, 0, 0.
          2: obj('tv2', g_plane(0.72, 0.5), _mat_screen('tv_globe', emit_s=2.2), (0, 0, 0.217), parent=_tv, shadow=False)}
 # store-front windows (right wall) with bright parking-lot daylight
 for z in (-3.0, -0.6, 1.8):
-    _window_glow(MK, (6.98, 2.0, z), 2.0, 1.8, col_top='#cfe9ff', s=2.6, ry=-P2, mull=1, frame='#3a4048')
+    _window_glow(MK, (6.86, 2.0, z), 2.0, 1.8, col_top='#cfe9ff', s=2.6, ry=-P2, mull=1, frame='#3a4048')
 MK_FLY_BUG = _fly(MK, 'mk_fly')
 
 # ==================================================================== 2/7. LOT (built twice: morning + dusk)
@@ -420,7 +420,7 @@ def build_lot(key, sx, look):
     clouds = [make_cloud(G, (x, y, z), scale=s, seed=k + 1) for k, (x, y, z, s) in enumerate(((-14, 19.6, -28, 1.55), (-5.2, 20.8, -27, 1.65), (2.6, 19.2, -29, 1.5), (10.5, 20.4, -28, 1.6), (-9, 24.2, -34, 1.8)))]
     birds = [_bird(G, f'bird{i}') for i in range(4)]
     # David's wagon (front faces +x); roof rack + overloaded trunk of pudding cases
-    car, wheels = make_car(G, body='#6e4a2c', roof='#efe3c8', loc=(4.0, 0.0, 1.2), ry=P2, style='retro', headlights=0.7, taillights=0.9,
+    car, wheels = make_car(G, body='#6e4a2c', roof='#efe3c8', loc=(3.0, 0.0, 1.2), ry=P2, style='retro', headlights=0.7, taillights=0.9,
                            interior_col='#5a3a24', plate='PUDDNG', whitewall=True)
     rack = grp('rack', (0, 1.45, 0), parent=car)
     for i in range(6):
@@ -438,6 +438,7 @@ LOT = build_lot('lot', 100, 'morning_crisp')
 DUSK = build_lot('lot_dusk', 600, 'golden_hour')
 # finale jet ("PUDDING AIRWAYS") for lot_dusk
 JET = grp('jet', (0, -40, 0), parent=DUSK['G'])
+JET.scale = (0.5, 0.5, 0.5)
 _jw = mat_car_paint('#f4f6f8', rough=0.18, metallic=0.3, coat=1.0, coat_rough=0.05)
 _jr = mat_car_paint('#c0392b', rough=0.2, metallic=0.3, coat=1.0, coat_rough=0.05)
 obj('fus', g_lathe([(0.0, -5.0), (0.5, -4.5), (0.95, -3.2), (1.0, 2.0), (0.8, 3.8), (0.35, 5.0), (0.0, 5.3)], 28, axis='Y'), _jw, (0, 0, 0), (0, 0, -P2), JET, smooth=True)
@@ -486,8 +487,6 @@ for k in range(3):
     obj('step', g_rbox(0.55, 0.04, 0.16), _lm, (0, 0.2 + k * 0.2, 0.12 - k * 0.04), parent=_ld)
 obj('top', g_rbox(0.6, 0.05, 0.4, r=0.01, seg=1), mat_painted_metal('#e67e22', rough=0.4, metallic=0.3), (0, 0.6, 0), parent=_ld)
 # partition wall with doorway between garage and living room
-obj('part', g_rbox(0.14, 3.3, 2.4), mat_stucco('#c9d4e6', '#a6b3c9', scale=3.2), (0.4, 1.65, -3.2), parent=HM)
-obj('dframe', g_rbox(0.2, 0.12, 1.0), mat_wood('#f2ece0', '#d8cfbe', scale=6.0), (0.4, 2.2, -1.5), parent=HM)
 # pudding towers (grow by y-scale; reach the ceiling at the BONK)
 HM_TOWERS = []
 for (x, z, n) in ((-2.6, -2.9, 10), (-4.4, -2.0, 9), (-0.8, -3.4, 10), (-4.8, 1.4, 8), (1.3, -3.9, 9), (4.8, -3.6, 8), (5.0, -0.5, 7), (2.6, 1.2, 6)):
@@ -509,7 +508,7 @@ for s_ in (-1, 1):
     obj('sa', g_rbox(0.24, 0.6, 0.9, r=0.08, seg=3), _sfm, (s_ * 1.1, 0.4, 0), parent=_sf)
     obj('sc', g_rbox(0.95, 0.16, 0.7, r=0.06, seg=3), mat_fabric('#34b3a4', '#1d6b62', scale=30.0), (s_ * 0.5, 0.52, 0.05), parent=_sf)
 for i in range(22):
-    _cup(_sf, (_rh.uniform(-0.9, 0.9), 0.62 + _rh.uniform(0, 0.25), _rh.uniform(-0.2, 0.3)), 1.0, (_rh.uniform(-1, 1), _rh.uniform(0, 6), _rh.uniform(-1, 1)))
+    _cup(_sf, (_rh.uniform(-0.9, 0.9), 0.6 + _rh.uniform(0, 0.04), _rh.uniform(-0.2, 0.3)), 1.0, (_rh.uniform(-1, 1), _rh.uniform(0, 6), _rh.uniform(-1, 1)))
 _tvh = grp('tvh', (5.1, 0, -1.9), (0, -1.1, 0), HM)
 obj('tvst', g_rbox(0.9, 0.5, 0.5, r=0.02, seg=1), mat_wood('#5a3a22', '#3a2414', scale=5.0), (0, 0.25, 0), parent=_tvh)
 obj('tvb', g_rbox(0.8, 0.62, 0.6, r=0.06, seg=2, top_x=0.9, top_z=0.9), mat_painted_metal('#3a3a40', rough=0.4, metallic=0.2), (0, 0.82, 0), parent=_tvh)
@@ -521,12 +520,12 @@ obj('fl_p', g_cyl(0.02, 0.02, 1.6, 8), mat_chrome('#b08d57', rough=0.3), (0, 0.8
 obj('fl_b', g_cyl(0.18, 0.2, 0.04, 16), mat_chrome('#b08d57', rough=0.3), (0, 0.02, 0), parent=_fl)
 obj('fl_s', g_cyl(0.18, 0.26, 0.3, 18, caps=False), mat_emit('#ffd9a0', s=2.5, practical_kind='lamp'), (0, 1.7, 0), parent=_fl, smooth=True, shadow=False)
 lamp(HM, 1.4, 1.6, -3.85, energy=160.0, col=(1.0, 0.78, 0.5), r=0.2)
-lamp(HM, -2.4, 3.0, -1.0, energy=140.0, col=(1.0, 0.9, 0.75), r=0.3)
-obj('bulb', g_sphere(0.07, 12, 8), mat_emit('#fff2cc', s=8.0, practical_kind='lamp'), (-2.4, 3.15, -1.0), parent=HM, shadow=False)
-_window_glow(HM, (3.2, 1.9, -4.37), 1.8, 1.2, col_top='#2b4a9a', s=1.8, mull=1)
-obj('moon_w', g_circle(0.14), mat_emit('#f6f1d0', s=6.0), (3.6, 2.2, -4.42), parent=HM, shadow=False)
+lamp(HM, -2.4, 3.0, -1.0, energy=80.0, col=(1.0, 0.9, 0.75), r=0.3)
+obj('bulb', g_sphere(0.07, 12, 8), mat_emit('#fff2cc', s=4.0, practical_kind='lamp'), (-2.4, 3.15, -1.0), parent=HM, shadow=False)
+_window_glow(HM, (3.2, 1.9, -4.26), 1.8, 1.2, col_top='#2b4a9a', s=1.8, mull=1)
+obj('moon_w', g_circle(0.14), mat_emit('#f6f1d0', s=6.0), (3.6, 2.2, -4.31), parent=HM, shadow=False)
 for i in range(14):
-    obj('star', g_octa(0.012), mat_emit('#ffffff', s=6.0), (2.4 + (i * 0.37) % 1.6, 1.4 + (i * 0.53) % 0.95, -4.43), parent=HM, shadow=False)
+    obj('star', g_octa(0.012), mat_emit('#ffffff', s=6.0), (2.4 + (i * 0.37) % 1.6, 1.4 + (i * 0.53) % 0.95, -4.32), parent=HM, shadow=False)
 HM_TALLY = {k: _framed_board(HM, f'tally{k}', f'tally{k}', 1.6, 1.0, (1.95, 2.05, -3.95 + 0.002 * k), frame_col='#6b4a2b', emit_s=0.75) for k in range(4)}
 HM_CLUE = _halo(HM, 'hm_tally', (1.95, 1.4, -3.7), col='#ffd166', energy=5.0, spot=80.0, scale=0.7)
 HM_HH, HM_MH, HM_SH = _clock(HM, (-1.0, 2.55, -4.36), r=0.3)
@@ -544,7 +543,7 @@ obj('hl_ceil', g_plane(12.4, 8.8), mat_wood('#d9b98c', '#b8956a', scale=2.0, axi
 for x in (-4.5, -1.5, 1.5, 4.5):
     obj('beam', g_rbox(0.22, 0.26, 8.8, r=0.02, seg=1), mat_wood('#7a4f2a', '#4d2f17', scale=3.0), (x, 3.86, 0), parent=HL)
 for x in (-1.8, 1.4, 4.6):
-    _window_glow(HL, (x, 2.2, -4.36), 1.6, 1.9, col_top='#ffcf8a', s=3.2, mull=1, frame='#f6efe0')
+    _window_glow(HL, (x, 2.2, -4.26), 1.6, 1.9, col_top='#ffcf8a', s=3.2, mull=1, frame='#f6efe0')
 # double doors (swing open on "You see")
 HL_DOORS = []
 for s_ in (-1, 1):
@@ -553,7 +552,7 @@ for s_ in (-1, 1):
     obj('dwin', g_plane(0.4, 0.6), mat_emit('#ffd08a', s=3.0), (-s_ * 0.37, 1.65, 0.035), parent=hinge, shadow=False)
     obj('knob', g_sphere(0.04, 10, 8), mat_chrome('#d4a84a'), (-s_ * 0.66, 1.05, 0.06), parent=hinge, smooth=True)
     HL_DOORS.append((hinge, s_))
-obj('doorlight', g_plane(1.5, 2.3), mat_emit('#ffd08a', s=4.5, practical_kind='window'), (-4.2, 1.15, -4.42), parent=HL, shadow=False)
+obj('doorlight', g_plane(1.5, 2.3), mat_emit('#ffd08a', s=4.5, practical_kind='window'), (-4.2, 1.15, -4.37), parent=HL, shadow=False)
 obj('dlintel', g_rbox(1.8, 0.16, 0.12, r=0.02, seg=1), mat_wood('#f2ece0', '#d8cfbe', scale=6.0), (-4.2, 2.4, -4.32), parent=HL)
 _framed_board(HL, 'fdrive', 'food_drive', 3.4, 0.8, (0.9, 3.35, -4.3), frame_col='#7a1d16', emit_s=0.7)
 HL_FLAGS = _bunting(HL, -5.8, 5.8, 3.6, -2.4) + _bunting(HL, -5.8, 5.8, 3.5, 0.2)
@@ -569,7 +568,7 @@ for i in range(46):
     _cup(_tb, (_rt.uniform(-1.9, 1.9), 0.78, _rt.uniform(-0.4, 0.3)), 1.0, (0, _rt.uniform(0, 6.3), 0))
 for i in range(30):
     obj('lbl', g_rbox(0.08, 0.004, 0.05), mat_tex('cup_label', rough=0.5), (_rt.uniform(-1.8, 1.8), 0.785, _rt.uniform(-0.4, 0.4)), (0, _rt.uniform(0, 6.3), 0), _tb, shadow=False, share='peeled_lbl')
-_framed_board(HL, 'peel', 'peel_station', 1.1, 0.37, (0, 1.2, -1.75), frame_col='#13345f', emit_s=0.6)
+_framed_board(HL, 'peel', 'peel_station', 1.1, 0.37, (0, 0.47, -1.36), frame_col='#13345f', emit_s=0.6)
 obj('lbin', g_cyl(0.28, 0.24, 0.6, 20), mat_painted_metal('#2b3f73', rough=0.4, metallic=0.3), (2.6, 0.3, -2.2), parent=HL, smooth=True)
 make_text_3d('lbint', 'LABELS', mat_toon('#ffffff'), size=0.09, loc=(2.6, 0.4, -1.93), parent=HL)
 HL_LABELS = [obj('flbl', g_rbox(0.1, 0.004, 0.06), mat_tex('cup_label', rough=0.5), (0, -30, 0), parent=HL, shadow=False, share='peeled_lbl') for _ in range(14)]
@@ -644,18 +643,18 @@ for i in range(3):
         obj('fd', g_rbox(0.6, 0.36, 0.02, r=0.01, seg=1), mat_painted_metal('#8d9a8a', rough=0.35, metallic=0.5), (0, 0.25 + k * 0.42, 0.31), parent=fc)
         obj('fh', g_rbox(0.14, 0.03, 0.03, r=0.005, seg=1), mat_chrome('#d4a84a'), (0, 0.36 + k * 0.42, 0.33), parent=fc)
 shelf(OF, 3.6, -3.55, rows=4, w=1.4, h=2.0)
-_window_glow(OF, (4.68, 1.9, -0.8), 1.5, 1.3, col_top='#25407a', s=1.6, ry=-P2, mull=1, frame='#3a2a1d')
+_window_glow(OF, (4.58, 1.9, -0.8), 1.5, 1.3, col_top='#25407a', s=1.6, ry=-P2, mull=1, frame='#3a2a1d')
 for i in range(10):
-    obj('city', g_box(0.05, 0.08, 0.02), mat_emit('#ffd27a', s=6.0), (4.66, 1.4 + (i * 0.17) % 0.8, -1.4 + (i * 0.31) % 1.2), parent=OF, shadow=False)
+    obj('city', g_box(0.05, 0.08, 0.02), mat_emit('#ffd27a', s=6.0), (4.6, 1.4 + (i * 0.17) % 0.8, -1.4 + (i * 0.31) % 1.2), parent=OF, shadow=False)
 OF_HH, OF_MH, OF_SH = _clock(OF, (-1.8, 2.75, -3.76), r=0.26)
 OF_FAN = _ceiling_fan(OF, (1.5, 3.1, -1.0))
 _framed_board(OF, 'moonp', 'moon_poster', 0.75, 0.96, (-4.66, 1.9, 0.6), rot=(0, P2, 0), frame_col='#0f1b3d', emit_s=0.6)
 _plant(OF, 2.2, -3.4, s=1.2, seed=9)
 lamp(OF, 0.0, 3.0, -1.0, energy=150.0, col=(1.0, 0.85, 0.65), r=0.3)
-lamp(OF, -2.7, 2.0, -1.4, energy=90.0, col=(0.7, 0.8, 1.0), r=0.3)
+lamp(OF, -2.7, 2.0, -1.0, energy=28.0, col=(0.7, 0.8, 1.0), r=0.3)
 # moon model + orbiting toy plane (hanging on a wire)
 OF_MOON = grp('moon', (-2.7, 2.5, -2.4), parent=OF)
-obj('moon_s', g_sphere(0.42, 28, 18), mat_concrete('#d9d6cc', '#9c978a', scale=3.0), (0, 0, 0), parent=OF_MOON, smooth=True)
+obj('moon_s', g_sphere(0.42, 28, 18), mat_concrete('#b9b5ab', '#7c776b', scale=3.0), (0, 0, 0), parent=OF_MOON, smooth=True)
 for i in range(9):
     obj('crater', g_cyl(0.06 + (i % 3) * 0.03, 0.04, 0.02, 14), mat_concrete('#a9a498', '#7c776b', scale=6.0), (0, 0, 0), (0, 0, 0), OF_MOON).location = (
         0.41 * math.cos(i * 1.9) * math.cos(i * 0.7), 0.41 * math.sin(i * 0.7), 0.41 * math.sin(i * 1.9) * math.cos(i * 0.7))
@@ -743,7 +742,7 @@ def _lot_life(L, f, t, P, dusk=False):
         bg.location = (14.0 - ((t * (1.8 + i * 0.25) + i * 6.0) % 30.0), 7.5 + (i % 2) * 1.3 + 0.3 * math.sin(t * 2 + i), -9.0 - i)
         _flap(wl, wr, t, 9.0)
     L['pass'].location = (22.0 - ((f * 0.2) % 46.0), 0.0, 7.45)
-    cx = float(P.get('car_x', 4.0))
+    cx = float(P.get('car_x', 3.0))
     sag = float(P.get('car_sag', 0.15))
     L['car'].location = (cx, -0.05 * sag, 1.2)
     L['car'].rotation_euler = (-0.07 * sag, P2, 0)
@@ -812,12 +811,12 @@ def animate_sets(f, setname, P=None):
         ju = float(P.get('jet_u', -1))
         show(JET, ju >= 0)
         if ju >= 0:
-            JET.location = (lerp_f(-34.0, 30.0, ju), 9.5 - 2.0 * math.sin(ju * math.pi), -5.5)
+            JET.location = (lerp_f(-22.0, 18.0, ju), 5.6 - 0.8 * math.sin(ju * math.pi), -2.4)
             JET.rotation_euler = (0.12 * math.sin(ju * 6.28), 0.0, 0.05)
             for i, tr in enumerate(JET_TRAIL):
                 show(tr, True)
-                tr.location = (JET.location[0] - 6.0 - i * 2.4, JET.location[1] + 0.2 * math.sin(i), -5.5 + 0.3 * math.cos(i))
-                s = 0.5 + i * 0.18
+                tr.location = (JET.location[0] - 3.0 - i * 1.2, JET.location[1] + 0.1 * math.sin(i), -2.4 + 0.15 * math.cos(i))
+                s = 0.25 + i * 0.09
                 tr.scale = (s * 1.6, s, s)
         else:
             for tr in JET_TRAIL:

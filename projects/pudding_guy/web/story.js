@@ -132,28 +132,28 @@ const CAM = {
   y1:  [[-1.4, 1.55, 1.6], [-2.3, 2.15, 2.4],  [-1.5, 2.45, -2.5], [-2.5, 2.9, -2.6], 50, 56, 2.2, -1.6, 4.4],
   y2:  [[-4.6, 1.6, 0.9],  [-3.0, 1.62, 1.35], [-3.0, 1.38, -1.9], [-1.6, 1.42, -1.7], 50, 50, -1.8, 1.6, 3.6],
   y2b: [[-0.4, 1.7, 1.45], [-1.15, 1.66, 0.95], [-1.25, 1.62, -1.6], [-1.3, 1.6, -1.7], 52, 46, 2.0, -1.8, 3.0],
-  y3:  [[-0.95, 1.5, -0.55], [-0.85, 1.48, -0.95], [-0.95, 1.45, -1.32], [-0.95, 1.45, -1.32], 44, 36, -1.2, 1.6, 2.2],
+  y3:  [[-1.0, 1.5, 1.75], [-1.05, 1.48, 1.4], [-1.08, 1.45, -1.5], [-1.06, 1.45, -1.5], 46, 44, -1.2, 1.6, 2.2],
   y3b: [[-0.7, 1.55, 0.2], [1.6, 2.1, 1.9],     [-0.8, 1.6, -1.3], [0.6, 2.3, -1.6], 48, 56, 2.6, -2.2, 3.8],
   y4:  [[-2.3, 1.75, 0.9], [-2.05, 1.32, 0.5], [-2.05, 1.6, -2.0], [-2.0, 1.12, -2.1], 50, 46, -2.0, 1.8, 2.8],
   m1:  [[0.85, 1.6, 0.6],  [-1.05, 1.66, 1.35], [-0.6, 1.3, -1.3], [-0.65, 1.34, -1.35], 50, 50, 2.4, -2.0, 3.0],
   m2:  [[-3.4, 1.85, 2.4], [-0.2, 1.75, 2.9],  [-1.6, 1.3, -1.9], [-0.9, 1.3, -1.8], 56, 54, -2.6, 2.2, 4.2],
-  c1:  [[2.8, 1.72, 1.1],  [4.75, 1.66, 0.05], [5.3, 1.55, -2.2], [5.55, 1.6, -2.35], 50, 44, 2.4, -1.6, 2.8],
+  c1:  [[2.8, 1.72, 1.4],  [4.5, 1.7, 1.0], [5.3, 1.55, -2.2], [5.55, 1.6, -2.35], 50, 44, 2.4, -1.6, 2.8],
   c1b: [[3.2, 1.75, 2.3],  [4.4, 1.7, 2.0],    [4.4, 1.38, -1.4], [4.9, 1.42, -1.6], 54, 52, -2.0, 2.0, 3.6],
   c2:  [[3.9, 1.62, 1.35], [5.05, 2.05, 0.55], [4.75, 1.5, -1.0], [6.2, 2.45, -3.1], 50, 46, 1.8, -2.2, 3.2],
   c2b: [[5.3, 2.1, 0.2],   [4.2, 1.82, 2.05], [6.3, 2.5, -3.1], [5.2, 1.6, -1.6], 44, 54, -2.4, 2.2, 3.6],
   c3:  [[4.35, 1.6, 0.75], [5.35, 1.62, 0.95], [4.95, 1.52, -1.05], [5.25, 1.55, -1.5], 48, 46, 2.0, -1.8, 3.0],
   // lot: storefront faces z~-4.0, sidewalk z -4..-0.2 (y .14), road z>0; wagon along x at z=1.2
-  l1:  [[-7.5, 1.9, 6.2],  [-1.0, 1.75, 5.4],  [-6.0, 1.3, 0.8], [0.2, 1.25, 0.6], 54, 52, -2.8, 2.2, 5.0],
+  l1:  [[-7.5, 2.6, 6.2],  [-1.0, 2.45, 5.4],  [-6.0, 1.2, -1.0], [0.2, 1.15, -1.2], 54, 52, -2.8, 2.2, 5.0],
   l2:  [[1.2, 1.75, 2.4],  [-0.6, 1.72, 1.6],  [-1.9, 1.62, -2.6], [-2.0, 1.66, -2.7], 50, 48, 2.0, -1.8, 3.4],
   l2b: [[-0.9, 1.75, -0.4], [-1.3, 1.82, -1.6], [-1.5, 1.8, -3.9], [-1.45, 1.8, -3.95], 50, 42, -1.6, 1.8, 2.6],
   l3:  [[3.2, 1.3, 1.1],   [2.2, 1.28, 0.6],  [1.9, 1.18, -1.7], [2.0, 1.2, -1.75], 50, 46, 2.2, -2.0, 2.8],
-  l4:  [[3.8, 0.95, 2.6],  [3.3, 1.05, 2.15], [2.0, 0.85, 1.2], [2.0, 0.8, 1.2], 46, 42, -2.0, 2.0, 2.4],
-  l4b: [[3.6, 1.1, 2.4],   [4.8, 2.05, 5.6],  [1.8, 0.8, 1.1], [0.4, 1.2, -0.6], 46, 56, 2.4, -2.0, 4.6],
+  l4:  [[-1.2, 1.0, 3.6],  [-0.7, 1.1, 3.0], [0.8, 0.85, 0.6], [0.85, 0.8, 0.5], 46, 42, -2.0, 2.0, 2.4],
+  l4b: [[-0.8, 1.1, 3.4],  [-1.6, 2.05, 6.0], [0.8, 0.8, 0.7], [0.6, 1.2, -0.6], 46, 56, 2.4, -2.0, 4.6],
   // home: garage x<0.4 (towers), living x>0.4, back wall z=-4.4, ceiling 3.3; David garage (-2.0,0,-1.5)
   g1:  [[-1.2, 0.9, 2.3],  [-2.0, 1.75, 3.2],  [-2.5, 1.6, -2.6], [-2.6, 2.1, -2.8], 50, 56, -2.2, 2.0, 4.0],
-  g2:  [[-0.5, 1.62, 2.2], [2.4, 1.66, 1.6],  [0.6, 1.5, -2.2], [3.2, 1.35, -2.8], 52, 54, 2.0, -2.0, 3.8],
+  g2:  [[-0.5, 1.62, 2.2], [2.4, 1.66, 1.6],  [0.5, 1.4, -2.0], [2.0, 1.35, -2.4], 52, 54, 2.0, -2.0, 3.8],
   g3:  [[3.0, 2.05, 1.2],  [1.6, 2.6, 2.4],   [2.2, 1.7, -3.4], [1.0, 1.5, -3.0], 50, 56, -2.0, 1.8, 4.4],
-  g3b: [[0.6, 2.4, 2.2],   [-0.4, 2.95, 4.0], [0.2, 1.35, -2.4], [-0.6, 1.25, -2.6], 56, 60, 2.0, -1.4, 5.0],
+  g3b: [[0.6, 2.4, 2.2],   [-0.4, 2.95, 4.0], [1.2, 1.35, -2.3], [1.1, 1.25, -2.4], 56, 60, 2.0, -1.4, 5.0],
   w1:  [[-1.3, 1.25, 0.2], [-1.0, 1.22, -0.05], [-1.7, 1.2, -1.55], [-1.7, 1.22, -1.55], 46, 42, 6.0, 7.5, 2.6],
   w1b: [[-0.3, 1.45, 1.35], [-2.8, 1.6, 1.25], [-1.75, 1.55, -1.7], [-1.9, 1.7, -1.8], 50, 52, -3.0, 2.0, 3.4],
   // hall: doors at back-left x=-4.2 (z=-4.3), tables z=-1.9, volunteers behind z=-2.6, machine (4.3,0,-3.1)
@@ -162,13 +162,13 @@ const CAM = {
   s2:  [[-0.45, 1.25, -0.9], [0.3, 1.55, 0.6], [-0.35, 0.95, -1.75], [-0.2, 1.3, -2.2], 40, 50, 2.0, -2.0, 2.4],
   s2b: [[1.9, 1.62, 1.4],  [0.6, 1.62, 1.1],  [0.55, 1.5, -2.4], [0.45, 1.52, -2.5], 50, 48, -2.0, 2.0, 3.2],
   a1:  [[1.6, 1.7, 1.2],   [3.0, 1.62, 0.65], [3.8, 1.35, -2.8], [4.15, 1.35, -2.95], 52, 48, 2.2, -1.8, 3.2],
-  a1b: [[4.7, 1.25, -0.9], [3.9, 1.3, -1.25], [4.05, 1.15, -2.75], [4.15, 1.2, -2.8], 46, 40, -2.4, 2.0, 2.4],
+  a1b: [[3.7, 1.3, 0.4], [3.8, 1.32, 0.0], [3.8, 1.2, -2.6], [3.82, 1.22, -2.65], 46, 40, -2.4, 2.0, 2.4],
   a1c: [[3.4, 1.45, -0.6], [0.9, 2.2, 2.3],   [4.0, 1.5, -2.7], [2.0, 2.4, -1.4], 46, 56, 2.6, -2.4, 3.6],
   // office: desk (0,0,-2.0), Norm (0.1,0,-2.7), counter board back wall (0,2.45,-3.95), moon (-2.7,2.55,-2.4)
   o1:  [[1.8, 1.7, 1.6],   [0.6, 1.62, 1.2],  [0.25, 1.35, -2.4], [0.15, 1.42, -2.5], 52, 48, 2.0, -1.8, 3.2],
-  o2:  [[0.9, 2.05, 0.4],  [0.25, 2.25, 0.05], [0.0, 2.4, -3.9], [0.0, 2.45, -3.9], 50, 46, -1.6, 1.8, 3.2],
+  o2:  [[0.9, 1.85, 0.9],  [0.3, 1.95, 0.6], [0.0, 2.05, -3.6], [0.0, 2.15, -3.6], 54, 52, -1.6, 1.8, 3.2],
   o2b: [[0.2, 2.3, 0.2],   [1.5, 1.75, 1.9],  [0.0, 2.35, -3.9], [0.15, 1.7, -2.8], 46, 54, 2.0, -2.0, 4.0],
-  o3:  [[-0.9, 1.75, 0.9], [-1.7, 2.05, 0.3], [-2.6, 2.45, -2.4], [-2.7, 2.5, -2.4], 50, 46, -2.2, 2.4, 3.0],
+  o3:  [[-0.9, 1.75, 0.9], [-1.7, 2.05, 0.3], [-2.4, 2.1, -2.3], [-2.5, 2.2, -2.3], 50, 46, -2.2, 2.4, 3.0],
   o4:  [[2.3, 1.6, 1.3],   [1.25, 1.62, 1.2], [1.25, 1.5, -1.6], [0.6, 1.5, -2.2], 50, 48, 2.0, -2.0, 3.0],
   o4b: [[0.9, 1.35, -0.2], [1.9, 1.85, 1.6],  [0.8, 1.2, -1.6], [0.3, 1.45, -2.4], 44, 54, -2.4, 2.0, 3.4],
   // cabin: window wall z=-1.55 (windows y~1.25), seats z=-0.9 (David seated x=0), aisle z~0.3; Gloria (1.1,0,0.15)
@@ -181,12 +181,71 @@ const CAM = {
 
 export const camAt = (f, sid = shotAt(f).id) => {
   const S = BY_ID[sid] || shotAt(f), x0 = SX[S.set], c = CAM[S.id];
+  return camOf(S, f, x0, c, true);
+};
+const rawCam = (S, f) => camOf(S, f, SX[S.set], CAM[S.id], false);
+function camOf(S, f, x0, c, guard) {
   const rawU = (f - S.a) / Math.max(1, S.b - S.a), u = fastDrift(rawU);
   const p = lerp3(c[0], c[1], u), l = lerp3(c[2], c[3], u);
   const posW = clampRoom(S.set, x0, [x0 + p[0], p[1], p[2]]);
   const sh = addShake(f, posW, [x0 + l[0], l[1], l[2]], lerp(c[6], c[7], rawU));
-  return { pos: clampRoom(S.set, x0, sh.pos), look: sh.look, fov: lerp(c[4], c[5], u), roll: sh.roll };
+  const fov = lerp(c[4], c[5], u);
+  const P0 = clampRoom(S.set, x0, sh.pos);
+  if (!guard) return { pos: P0, look: sh.look, fov, roll: sh.roll };
+  const g = frameGuard(S, f, P0, sh.look, fov);
+  return { pos: clampRoom(S.set, x0, g.pos), look: g.look, fov, roll: sh.roll };
+}
+
+// ---- framing guard: keep a fixed (per shot) group of heads fully inside the 9:16 safe zone, never a giant face ----
+const ASP = 9 / 16, GROUP = {};
+const headsOf = (f, sid) => actorsAt(f, null, sid).map((a) => ({ who: JSON.parse(a.key)[0], s: a.s, p: [a.x, a.y + (JSON.parse(a.key)[1].pose === 'sit' ? 1.05 : 1.42) * a.s / 0.86, a.z] }));
+const viewAngles = (pos, look, p) => {
+  const yawC = Math.atan2(look[0] - pos[0], -(look[2] - pos[2])), pitC = Math.atan2(look[1] - pos[1], Math.hypot(look[0] - pos[0], look[2] - pos[2]));
+  const yaw = Math.atan2(p[0] - pos[0], -(p[2] - pos[2])), dist = Math.hypot(p[0] - pos[0], p[2] - pos[2]);
+  let dy = yaw - yawC; while (dy > Math.PI) dy -= 2 * Math.PI; while (dy < -Math.PI) dy += 2 * Math.PI;
+  return { dy, dp: Math.atan2(p[1] - pos[1], dist) - pitC, d: Math.hypot(dist, p[1] - pos[1]) };
 };
+function frameGuard(S, f, pos, look, fov) {
+  const tv = Math.tan((fov * Math.PI) / 360), H = Math.atan(tv * ASP), V = Math.atan(tv);
+  if (!(S.id in GROUP)) {  // choose the group once, at mid-shot, from the un-guarded camera
+    const mf = Math.round((S.a + S.b) / 2), C0 = rawCam(S, mf), hs = headsOf(mf, S.id).map((h) => ({ ...h, ...viewAngles(C0.pos, C0.look, h.p) })).filter((h) => Math.abs(h.dy) < 1.4).sort((a, b) => a.dy - b.dy);
+    const H0 = Math.atan(Math.tan((C0.fov * Math.PI) / 360) * ASP) * 0.8;
+    let best = [];
+    for (let i = 0; i < hs.length; i++) for (let j = i; j < hs.length; j++) {
+      const w = hs[j].dy - hs[i].dy + 0.23 * 2 / Math.max(1, hs[i].d); if (w > 2 * H0) break;
+      const sub = hs.slice(i, j + 1), cost = Math.abs((hs[i].dy + hs[j].dy) / 2);
+      if (sub.length > best.length || (sub.length === best.length && cost < best.cost)) { best = sub; best.cost = cost; }
+    }
+    GROUP[S.id] = best.map((h) => h.who);
+  }
+  const want = GROUP[S.id];
+  if (!want.length) return { pos, look };
+  const hs = headsOf(f, S.id).filter((h) => want.includes(h.who));
+  let P = pos.slice();
+  // dolly back if the nearest face would be too big (head width > 55% of frame width)
+  const near = Math.min(...hs.map((h) => viewAngles(P, look, h.p).d)), sMax = Math.max(...hs.map((h) => h.s));
+  const needD = (0.36 * sMax / 0.86) / (2 * Math.tan(H) * 0.55);
+  if (near < needD) { const fw = [look[0] - P[0], look[1] - P[1], look[2] - P[2]], n = Math.hypot(...fw); P = [0, 1, 2].map((i) => P[i] - (fw[i] / n) * (needD - near)); }
+  const A_ = hs.map((h) => viewAngles(P, look, h.p));
+  const mH = (a) => H * 0.9 - 0.23 / Math.max(0.5, a.d), mVt = V * 0.80 - 0.2 / Math.max(0.5, A_[0].d), mVb = V * 0.86;
+  const lo = Math.max(...A_.map((a) => a.dy - mH(a))), hi = Math.min(...A_.map((a) => a.dy + mH(a)));
+  let dYaw = lo <= hi ? Math.min(Math.max(0, lo), hi) : (lo + hi) / 2;
+  if (lo <= hi) {  // keep bystanders either fully in or fully out (no half faces at the edge)
+    const others = headsOf(f, S.id).filter((h) => !want.includes(h.who)).map((h) => viewAngles(P, look, h.p));
+    const straddle = (d) => others.some((a) => { const e = Math.abs(a.dy - d), w = 0.23 / Math.max(0.5, a.d); return e > H - w - 0.01 && e < H + w + 0.01; });
+    if (straddle(dYaw)) {
+      let bestD = dYaw, bestC = 1e9;
+      for (let k = 0; k <= 40; k++) { const d = lo + (hi - lo) * k / 40; if (!straddle(d) && Math.abs(d - dYaw) < bestC) { bestC = Math.abs(d - dYaw); bestD = d; } }
+      dYaw = bestD;
+    }
+  }
+  const plo = Math.max(...A_.map((a) => a.dp - mVt)), phi = Math.min(...A_.map((a) => a.dp + mVb));
+  const dPit = plo <= phi ? Math.min(Math.max(0, plo), phi) : (plo + phi) / 2;
+  if (Math.abs(dYaw) < 1e-6 && Math.abs(dPit) < 1e-6) return { pos: P, look };
+  const v = [look[0] - P[0], look[1] - P[1], look[2] - P[2]], hz = Math.hypot(v[0], v[2]), L = Math.hypot(hz, v[1]);
+  const yaw = Math.atan2(v[0], -v[2]) + dYaw, pit = Math.atan2(v[1], hz) + dPit;
+  return { pos: P, look: [P[0] + L * Math.cos(pit) * Math.sin(yaw), P[1] + L * Math.sin(pit), P[2] - L * Math.cos(pit) * Math.cos(yaw)] };
+}
 export const dofAt = (f, sid = shotAt(f).id) => {
   const S = BY_ID[sid] || shotAt(f), C = camAt(f, sid);
   const d = Math.hypot(C.pos[0] - C.look[0], C.pos[1] - C.look[1], C.pos[2] - C.look[2]);
@@ -258,7 +317,7 @@ export const actorsAt = (f, T, sid = shotAt(f).id) => {
       return [A('david', { expr: exAt(u, [[0, 'think'], [0.5, 'neutral'], [0.8, 'think']]), look: dart(f, 1, -0.4, 0.2), L: 'chin', R: 'holdUp', propR: 'pudding', headTilt: -4 }, [id === 'y2' ? lerp(-2.4, -1.4, ease(u)) : -1.3, 0, -1.45]),
         A('shopA', { expr: 'bored', look: 0.5, L: 'hold', propL: 'coffee', walk: f * 0.05 }, [id === 'y2' ? lerp(-5.6, -4.3, u) : -4.3, 0, -0.9])];
     }
-    if (id === 'y3') return [A('david', { expr: 'think', look: -0.3, L: 'chin', R: 'holdUp', propR: 'pudding', headTilt: -6 }, [-1.3, 0, -1.45])];
+    if (id === 'y3') return [A('david', { expr: 'think', look: -0.3, L: 'chin', R: 'holdUp', propR: 'pudding', headTilt: -6 }, [-1.55, 0, -1.65])];
     if (id === 'y3b') return [A('david', { expr: exAt(u, [[0, 'shock'], [0.4, 'beam']]), look: 0.3, L: 'up', R: 'up', headTilt: 6 * Math.sin(t * 5) }, [-1.3, 0, -1.45]), teddy({ expr: 'shock', L: 'up', R: 'point' })];
     if (id === 'y4') return [A('david', { expr: exAt(u, [[0, 'think'], [0.5, 'smugsmile']]), look: -0.5, L: 'hip', R: blendArm('hang', 'point', u * 2), headTilt: -5 }, [-1.55, 0, -1.4])];
     if (id === 'm1') return [A('david', { expr: exAt(u, [[0, 'think'], [0.35, 'nervous'], [0.7, 'grin']]), look: dart(f, 1, 0.2, 0.3), L: 'hold', propL: 'calculator', R: blendArm('hold', 'point', Math.abs(Math.sin(t * 9))), headTilt: -4 }, [-1.05, 0, -1.45]),
@@ -323,6 +382,7 @@ export const actorsAt = (f, T, sid = shotAt(f).id) => {
     const norm = A('norm', { expr: id === 'o1' ? exAt(u, [[0, 'bored'], [0.5, 'think']]) : shock ? 'shock' : id === 'o2' ? 'think' : 'smile', look: id === 'o3' ? -0.6 : dart(f, 3, 0.1, 0.3),
       L: shock ? 'up' : 'holdUp', propL: shock ? null : 'tape', R: id === 'o1' || id === 'o2' ? blendArm('hold', 'point', Math.abs(Math.sin(t * 10))) : 'up', headTilt: shock ? 7 * Math.sin(t * 5) : 0 }, [0.1, 0, -2.7]);
     if (id === 'o4' || id === 'o4b') return [norm, A('david', { expr: id === 'o4b' && u > 0.15 ? 'beam' : 'smugsmile', look: -0.5, L: 'hip', R: id === 'o4b' ? 'thumb' : 'point' }, [1.6, 0, -1.7])];
+    if (id === 'o3') return [norm, A('david', { expr: exAt(u, [[0, 'beam'], [0.6, 'laugh']]), look: -0.4, L: 'hip', R: 'up', headTilt: 5 * Math.sin(t * 5) }, [-1.95, 0, -1.7])];
     return [norm];
   }
 
@@ -349,7 +409,7 @@ export const propsAt = (f, sid = shotAt(f).id) => {
       cart_fill: fill,
       fly_cups: id === 'h1' ? 1 : id === 'm2' ? 1 : id === 'h2' ? 0.4 : 0,
       shelf_stock: id === 'm2' ? 1 - ease(u * 1.15) : k > 10 || k < 0 ? 0.08 : 1,
-      label_card: id === 'y3' ? [-0.95, 1.45 + 0.02 * Math.sin(t * 3), -1.42, 0.05, 0.1 * Math.sin(t * 1.5), 0, 0.55 + 0.2 * ease(u)] : id === 'y3b' ? [-0.8, 1.55, -1.45, 0, 0.1, 0, 0.75 * (1 - ease(u))] : HIDE,
+      label_card: id === 'y3' ? [-0.62, 1.45 + 0.02 * Math.sin(t * 3), -1.42, 0.05, 0.1 * Math.sin(t * 1.5), 0, 0.75 + 0.2 * ease(u)] : id === 'y3b' ? [-0.8, 1.55, -1.45, 0, 0.1, 0, 0.75 * (1 - ease(u))] : HIDE,
       planes: id === 'y3b' ? ease(u * 1.3) : 0,
       price_glow: id === 'y4' ? 0.6 + 0.6 * ease(u) + 0.15 * Math.sin(t * 9) : 0,
       label_glow: id === 'y3' ? 0.9 + 0.2 * Math.sin(t * 8) : 0,
@@ -359,7 +419,7 @@ export const propsAt = (f, sid = shotAt(f).id) => {
   }
   if (S.set === 'lot' || S.set === 'lot_dusk') {
     return {
-      car_x: id === 'l1' ? lerp(-9, 4.0, ease(u)) : 4.0,
+      car_x: id === 'l1' ? lerp(-9, 3.0, ease(u)) : 3.0,
       car_sag: id === 'l4' ? 0.25 * ease(u) : id === 'l4b' ? (u < 0.1 ? 0.25 + 7.5 * u : 1.0) : 0.15,
       sparks: id === 'l4b' && u > 0.08 ? 1 : 0,
       jet_u: id === 'f3' ? u : -1,

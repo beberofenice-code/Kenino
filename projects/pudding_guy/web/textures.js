@@ -103,7 +103,7 @@ export const TEXTURES = {
       barcode(g, ox + 410, 76, 90, 104); }
     txt(g, 'NET WT 4 OZ', w / 2, 30, 26, '#f2c14e'); txt(g, '+ FREE AIRLINE MILES!', w / 2, 226, 30, '#f2c14e');
   }),
-  case_print: () => C(512, 384, (g, w, h) => { g.fillStyle = '#c99a5e'; g.fillRect(0, 0, w, h); grain(g, w, h, 0.08, 900);
+  case_print: () => C(512, 384, (g, w, h) => { g.translate(w, h); g.rotate(Math.PI); g.fillStyle = '#c99a5e'; g.fillRect(0, 0, w, h); grain(g, w, h, 0.08, 900);
     g.fillStyle = '#5a2f17'; g.fillRect(0, 120, w, 150); txt(g, 'CHOCO PUDDING', w / 2, 170, 52, '#f4e6cf'); txt(g, '48 CUPS', w / 2, 232, 40, '#f2c14e');
     txt(g, 'THIS SIDE UP', w / 2, 50, 30, '#5a2f17'); g.strokeStyle = '#5a2f17'; g.lineWidth = 6; g.strokeRect(10, 10, w - 20, h - 20); barcode(g, 330, 290, 150, 80); }),
   cup_lid: () => C(256, 256, (g, w, h) => { const r = g.createRadialGradient(100, 90, 10, 128, 128, 128); r.addColorStop(0, '#ffffff'); r.addColorStop(1, '#b9c2cc'); g.fillStyle = r; g.fillRect(0, 0, w, h); txt(g, 'PEEL', 128, 128, 50, '#c0392b'); }),
