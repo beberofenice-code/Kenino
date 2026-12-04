@@ -1,29 +1,38 @@
-# Blender stage (steps 6-7): real 3D sets, rendered with EEVEE on your GPU
+# Blender stage (steps 6-7): semi-realistic PBR 3D sets + thick-outlined 2D cartoon characters (Blender 4.2+ EEVEE Next)
 
 The browser engine plans every frame (camera path, where each character stands, which pose card it shows).
-Blender builds the world from simple shapes with toon materials and an ink outline, drops the 2D character cards
-into it, and renders frame by frame. Only the characters are 2D; everything else is real 3D.
+Blender 4.2+ EEVEE Next builds rich, beveled, procedurally shaded PBR 3D environments with `ShaderNodeAmbientOcclusion` contact shadows, hybrid Nishita + gradient skies, directional `SUN` shadows, reflective glass with visible recessed interiors, `AgX - Medium High Contrast` color management, and Compositor `FOG_GLOW` glare. Crisp thick-outlined 2D cartoon character cards (`characters/rick.js`) sit inside the world with subtle directional shading, opaque cast shadows, and grounded foot contact shadows.
 
 ## Files
-- `parts/a_lib.py` render setup (EEVEE/Cycles/Workbench), toon + emission materials, ink outline, shape builders
-- `parts/b_props.py` reusable props: rooms, lamps, desks, shelves, books, rounded boxes, a cartoon car
-- `parts/c_fx.py` 3D FX pool: coins, bills, smoke puffs, sweat drops, shock rings, sparks, a fly
-- `parts/d_sets_example.py` **your sets go here** (example: a town street and a study)
-- `parts/e_cards_cam.py` lights, character cards, camera
-- `parts/f_drive.py` per-frame driver: reads `data/frames.json`, shows the set, moves the camera, places cards, renders, mixes dissolves. Resumable.
+- `parts/a_lib.py` Blender 4.2+ EEVEE Next setup (`BLENDER_EEVEE_NEXT`, zero deprecated 3.x/4.1 flags), AgX + Compositor `FOG_GLOW` glare & color grade, hybrid Nishita/gradient sky dome, lighting mood presets (`morning_crisp`, `golden_hour`, `moody_interior`), reusable procedural PBR material library (`mat_brick_wall`, `mat_brick_paver`, `mat_asphalt`, `mat_concrete`, `mat_stucco`, `mat_car_paint`, `mat_chrome`, `mat_painted_metal`, `mat_rubber_tire`, `mat_glass_reflective`, `mat_wood`, `mat_foliage`, `mat_fabric`, `mat_cloud`) with AO contact shadows, and beveled/lathe/blob/3D-font geometry helpers
+- `parts/b_props.py` multi-part beveled PBR prop generators (cars with hollow interior seats, pillars, recessed reflective glass, wipers, mirrors, chrome trim, tires with hubcaps & valve stems; multi-story brick buildings with recessed windows, venetian blinds, concrete sills/lintels, awnings, readable 3D signboards; street dressing: herringbone sidewalks, segmented curbs, double-yellow roads, streetlamps, hydrants, street signs, benches, multi-branch layered trees, planters, bins, bistro sets, newsboxes, clouds; cutaway props: notebook, calendar, clock; glowing spotlight clue highlights)
+- `parts/c_fx.py` 3D FX pool + directional `SUN`/fill/rim/`clue_spot` lighting rig + `apply_lighting_preset()`
+- `parts/d_sets_example.py` **example sets** (dense sunlit brick urban street + moody detective study interior). Replace per project via `python3 blender/build.py out.py projects/<slug>/blender/d_sets.py`.
+- `parts/e_cards_cam.py` grounded 2D cartoon character cards (crisp thick outlines, subtle directional shading, hard shadow-ray silhouettes, soft foot contact AO), tuned Camera DOF, and eased dolly/whip-zoom/orbit/cutaway camera rigs
+- `parts/f_drive.py` per-frame driver: reads `data/frames.json`, applies set/per-frame/CLI `--mood` presets, clue spotlights, camera rigs, DOF, grounded character cards, renders, and mixes dissolves. Resumable.
 - `build.py` joins `parts/*.py` into `scene.py`
 - `export.mjs` + `web/` export your `story.js` from the browser: `frames.json`, character cards (`cards/*.webp`), textures (`tex/*.png`)
 
 ## Quick test (no story needed)
+```bash
+python3 blender/build.py
+xvfb-run -a blender -b -P blender/scene.py -- --demo --out demo --engine EEVEE --samples 16
 ```
-python build.py
-blender -b -P scene.py -- --demo --out demo --aspect 16:9
-```
-Renders 6 stills of the example sets into `demo/`.
+Renders showcase stills (`morning_crisp` street, `golden_hour` street with glowing clue, wide street, and `moody_interior` study) into `demo/`.
+
+## CLI flags
+- `--engine EEVEE|CYCLES|WORKBENCH` (default `EEVEE` → `BLENDER_EEVEE_NEXT` in Blender 4.2, `BLENDER_EEVEE` in 4.3+)
+- `--mood morning_crisp|golden_hour|moody_interior` (optional lighting mood override)
+- `--samples 16` (EEVEE TAA render samples)
+- `--scale 1.0` (resolution multiplier on 1080×1920 for `9:16` or 1920×1080 for `16:9`)
+- `--dof 1|0` (Camera Depth of Field, default `1`)
+- `--bloom 1|0` (Compositor `FOG_GLOW` glare, default `1`)
+- `--ink 0.25` (world accent ink multiplier for legacy props; PBR props default to `ink=0`)
+- `--resume` (skip already-rendered frames)
 
 ## Real video
 1. Put your `story.js` (exports `TOTAL, SHOTS, XF, shotAt, camAt, dofAt, actorsAt`, each shot `{id, a, b, set}`) and the built `toon.js` in `web/`.
 2. `node export.mjs data` (needs Node + `npm i playwright`).
-3. Build your sets in `parts/d_sets_example.py` with the same `set` names and X offsets as your story.
-4. `python build.py`, then run `RENDER_BLENDER.bat` (or `blender -b -P scene.py -- --data data --out frames --frames 0-N --resume`).
-5. The .bat finishes with ffmpeg: soft face glow (screen blend 0.4), captions, sound mix.
+3. Build your dense PBR sets in `projects/<slug>/blender/d_sets.py` with the same `set` names and X offsets as your story (at least one lighting/time-of-day shift).
+4. `python3 blender/build.py scene.py projects/<slug>/blender/d_sets.py`, then run Blender (`--engine EEVEE --samples 16 --resume`).
+5. Finish with ffmpeg + bold 1–2 word lower-safe-zone captions (`python3 tools/captions.py work/words.json captions.ass`) + sound mix.
