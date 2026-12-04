@@ -1,0 +1,28 @@
+Music / SFX log - orange_juice_jackpot ("The $5 Orange Juice That Paid Out $315 Million")
+All music & SFX are fresh downloads under Mixkit Stock Music / Sound Effects Free License (commercial use, no attribution required).
+Verified zero music reuse from aksidente_p1 (which used Mixkit #1072 Owies Ukulele and #138 Forest Treasure).
+
+Music (Mixkit Stock Music Free License):
+  - "Upbeat Jazz" (Mixkit #2) — story, errand, refund line & scanner buildup (0.00–57.55 s)
+  - "Feeling Happy" (Mixkit #801) — triumphant mood shift from JACKPOT reveal to finale (57.45–80.53 s)
+  (Unused alternate downloaded for audition: "Light it Up Boy", Mixkit #1029)
+
+Ambience (Mixkit Sound Effects Free License):
+  - City/street ambience (Mixkit #2930) — subtle bed under exterior shots
+
+SFX (Mixkit Sound Effects Free License, Raw/sfx/):
+  - Whooshes: #1489, #1490, #1491, #1492
+  - Coins / Cash: #1939, #1993, #1996, #1999, #2841
+  - Dings / Bells / Sparkle: #938, #2864, #3060
+  - Pops: #2354, #2357, #2358
+  - Laughs: #414, #424
+  - Clicks / Domino ticks: #1109, #2531
+  - Win fanfares: #212, #269, #600
+  - Camera shutters: #1430, #1432
+  - Applause / Crowd: #518
+  - Glass clinks: #759, #2826
+  - Scanner beeps / error: #988, #1082, #1083
+
+Voice:
+  - ElevenLabs eleven_v4, voice "Peter - Engaging and Informative", ONE take (1,401 characters).
+  - Silence-only trimming via tools/tighten_voice.py (--speed 1.0 --keep 0.11, -58 dB threshold, zero clipped words).

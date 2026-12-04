@@ -1,0 +1,384 @@
+{
+ "duration": 80.648313,
+ "frames30": 2419,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   3.11446
+  ],
+  [
+   3.49463,
+   7.73898
+  ],
+  [
+   8.0565,
+   8.46179
+  ],
+  [
+   8.60904,
+   13.3923
+  ],
+  [
+   13.7218,
+   15.9177
+  ],
+  [
+   16.2497,
+   18.3964
+  ],
+  [
+   18.7236,
+   20.3605
+  ],
+  [
+   20.6281,
+   22.962
+  ],
+  [
+   23.0963,
+   23.8343
+  ],
+  [
+   24.1861,
+   25.7017
+  ],
+  [
+   25.9372,
+   29.2936
+  ],
+  [
+   29.6602,
+   31.1141
+  ],
+  [
+   31.3811,
+   33.3714
+  ],
+  [
+   33.724,
+   34.2075
+  ],
+  [
+   34.4141,
+   36.4055
+  ],
+  [
+   36.7595,
+   40.477
+  ],
+  [
+   40.6954,
+   42.0252
+  ],
+  [
+   42.3693,
+   44.48
+  ],
+  [
+   44.8574,
+   45.4534
+  ],
+  [
+   45.7893,
+   46.2074
+  ],
+  [
+   46.5701,
+   47.185
+  ],
+  [
+   47.5062,
+   48.4356
+  ],
+  [
+   48.7879,
+   48.9928
+  ],
+  [
+   49.309,
+   50.463
+  ],
+  [
+   50.7984,
+   51.8884
+  ],
+  [
+   52.2207,
+   53.0635
+  ],
+  [
+   53.8665,
+   54.241
+  ],
+  [
+   54.7033,
+   55.8107
+  ],
+  [
+   56.1601,
+   57.1981
+  ],
+  [
+   57.5427,
+   58.2126
+  ],
+  [
+   58.4786,
+   59.3904
+  ],
+  [
+   59.5284,
+   61.329
+  ],
+  [
+   61.6701,
+   65.3672
+  ],
+  [
+   65.7142,
+   66.0549
+  ],
+  [
+   66.2074,
+   69.3054
+  ],
+  [
+   69.6281,
+   71.0152
+  ],
+  [
+   71.1871,
+   73.3275
+  ],
+  [
+   73.6836,
+   76.9144
+  ],
+  [
+   77.0896,
+   78.5289
+  ],
+  [
+   78.8414,
+   80.3804
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "He returned $5 orange juice to save $2 .50,",
+   "s": 0.0,
+   "e": 2.98
+  },
+  {
+   "text": "and accidentally won $315 million.",
+   "s": 3.34,
+   "e": 6.9
+  },
+  {
+   "text": "You see,",
+   "s": 7.96,
+   "e": 8.28
+  },
+  {
+   "text": "New Jersey accountant Tyab Suami had just refinanced his house for his daughter's college.",
+   "s": 8.58,
+   "e": 13.1
+  },
+  {
+   "text": "Money was tighter than a submarine hatch.",
+   "s": 13.7,
+   "e": 15.64
+  },
+  {
+   "text": "Then,",
+   "s": 16.32,
+   "e": 16.48
+  },
+  {
+   "text": "he brings home $5 juice.",
+   "s": 16.72,
+   "e": 18.06
+  },
+  {
+   "text": "His wife waves a sale flyer.",
+   "s": 18.74,
+   "e": 20.12
+  },
+  {
+   "text": "$5?",
+   "s": 20.74,
+   "e": 20.92
+  },
+  {
+   "text": "It's $2 .50 elsewhere!",
+   "s": 21.64,
+   "e": 22.82
+  },
+  {
+   "text": "Take it back!",
+   "s": 23.12,
+   "e": 23.62
+  },
+  {
+   "text": "In line,",
+   "s": 24.14,
+   "e": 24.46
+  },
+  {
+   "text": "folks would joke,",
+   "s": 24.94,
+   "e": 25.46
+  },
+  {
+   "text": "Bro,",
+   "s": 25.9,
+   "e": 26.08
+  },
+  {
+   "text": "you spent $3 in gas to save $2 .50.",
+   "s": 26.38,
+   "e": 29.18
+  },
+  {
+   "text": "Tyab pockets the refund and spots a glowing powerball sign.",
+   "s": 29.18,
+   "e": 33.28
+  },
+  {
+   "text": "Odds?",
+   "s": 33.6,
+   "e": 34.14
+  },
+  {
+   "text": "Like flipping 28 heads in a row.",
+   "s": 34.44,
+   "e": 36.18
+  },
+  {
+   "text": "So,",
+   "s": 36.78,
+   "e": 36.92
+  },
+  {
+   "text": "the accountant immediately spends $4 on two quick picks and forgets them overnight.",
+   "s": 37.12,
+   "e": 41.64
+  },
+  {
+   "text": "Next day,",
+   "s": 42.4,
+   "e": 42.8
+  },
+  {
+   "text": "he scans them at a corner store.",
+   "s": 43.02,
+   "e": 44.34
+  },
+  {
+   "text": "Take it one,",
+   "s": 44.8,
+   "e": 45.24
+  },
+  {
+   "text": "zero.",
+   "s": 45.8,
+   "e": 45.98
+  },
+  {
+   "text": "Take it two,",
+   "s": 46.62,
+   "e": 47.0
+  },
+  {
+   "text": "see retailer.",
+   "s": 47.7,
+   "e": 48.0
+  },
+  {
+   "text": "Wait,",
+   "s": 48.78,
+   "e": 48.88
+  },
+  {
+   "text": "did I break the machine?",
+   "s": 49.2,
+   "e": 50.18
+  },
+  {
+   "text": "The cashier scans it and freezes.",
+   "s": 50.84,
+   "e": 52.62
+  },
+  {
+   "text": "Oh my god.",
+   "s": 53.38,
+   "e": 54.12
+  },
+  {
+   "text": "50 ,000?",
+   "s": 54.52,
+   "e": 55.62
+  },
+  {
+   "text": "She flips the slip.",
+   "s": 56.2,
+   "e": 57.02
+  },
+  {
+   "text": "Jackpot.",
+   "s": 57.58,
+   "e": 58.06
+  },
+  {
+   "text": "$315 million.",
+   "s": 58.46,
+   "e": 60.42
+  },
+  {
+   "text": "His hands shake through four claim forms and a two -hour drive home.",
+   "s": 61.4,
+   "e": 65.18
+  },
+  {
+   "text": "You see,",
+   "s": 65.76,
+   "e": 65.92
+  },
+  {
+   "text": "quick pick picks numbers the exact split second it prints.",
+   "s": 66.18,
+   "e": 69.0
+  },
+  {
+   "text": "One returned orange tipped every domino straight into that second.",
+   "s": 69.64,
+   "e": 73.18
+  },
+  {
+   "text": "Yet,",
+   "s": 73.58,
+   "e": 73.82
+  },
+  {
+   "text": "he kept working three weeks for his 200 coworkers.",
+   "s": 74.0,
+   "e": 76.34
+  },
+  {
+   "text": "Then,",
+   "s": 77.2,
+   "e": 77.32
+  },
+  {
+   "text": "toasted the cameras.",
+   "s": 77.42,
+   "e": 78.16
+  },
+  {
+   "text": "I love orange juice now.",
+   "s": 78.84,
+   "e": 80.22
+  }
+ ]
+}

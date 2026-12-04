@@ -1488,9 +1488,15 @@ def set_clue_glow(clue_or_name, strength=1.0, visible=True, frame=0):
     if info is None:
         return
     g = info['group']
-    g.hide_render = not visible
-    for c in g.children_recursive:
-        c.hide_render = not visible
+    nv = not visible
+    if g.hide_render != nv:
+        g.hide_render = nv
+    ch = info.get('_children')
+    if ch is None:
+        ch = info['_children'] = list(g.children_recursive)
+    for c in ch:
+        if c.hide_render != nv:
+            c.hide_render = nv
     k = max(0.0, float(strength)) if visible else 0.0
     info['emit_main'].default_value = info['base_emit'] * k
     info['emit_soft'].default_value = info['base_emit'] * 0.65 * k

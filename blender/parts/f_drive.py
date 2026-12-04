@@ -7,14 +7,45 @@ import time
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
 
-def show(o, v):
-    o.hide_render = not v
-    for c in o.children_recursive:
-        c.hide_render = not v
+def _build_desc_cache():
+    kids = {}
+    for o_ in S.objects:
+        p_ = o_.parent
+        if p_ is not None:
+            kids.setdefault(p_, []).append(o_)
+    cache = {}
+    def collect(o_):
+        res = cache.get(o_)
+        if res is not None:
+            return res
+        out = []
+        for ch_ in kids.get(o_, ()):
+            out.append(ch_)
+            out.extend(collect(ch_))
+        cache[o_] = out
+        return out
+    for o_ in list(kids.keys()):
+        collect(o_)
+    return cache
 
-for o_ in FXG.children_recursive:
+_DESC_CACHE = _build_desc_cache()
+
+def show(o, v):
+    nv = not v
+    if o.hide_render != nv:
+        o.hide_render = nv
+    ds = _DESC_CACHE.get(o)
+    if ds:
+        for c in ds:
+            if c.hide_render != nv:
+                c.hide_render = nv
+
+for o_ in _DESC_CACHE.get(FXG, ()):
     o_.hide_render = True          # FX start hidden; reveal them in animate_sets
 NOCEIL = [o for o in S.objects if o.name.startswith('NOCEIL')]   # ceilings stay open so camera can look in
+SET_OBJS = {k_: [g_] + _DESC_CACHE.get(g_, []) for k_, g_ in SETS.items()}
+_LAST_SET = None
+_LAST_LOOK = None
 CS = 1.28
 IMG_CACHE = {}
 
@@ -29,18 +60,37 @@ def _resolve_card_path(actor):
     return os.path.join(DATA, 'cards', f"c{actor['id']}.webp")
 
 def apply(f, st):
+    global _LAST_SET, _LAST_LOOK
     setname = st.get('set') or st['sid']
-    for k_, g_ in SETS.items():
-        show(g_, k_ == setname)
-    for o_ in NOCEIL:
-        o_.hide_render = True
+    if setname != _LAST_SET:
+        for k_, objs_ in SET_OBJS.items():
+            nv = (k_ != setname)
+            if _LAST_SET is not None and k_ != setname and k_ != _LAST_SET:
+                continue
+            for o_ in objs_:
+                if o_.hide_render != nv:
+                    o_.hide_render = nv
+        for o_ in NOCEIL:
+            if not o_.hide_render:
+                o_.hide_render = True
+        _LAST_SET = setname
 
     sx = SET_X[setname]
     FXG.location = (sx, 0, 0)
 
-    # Apply lighting mood preset: CLI --mood > per-frame 'mood'/'lighting' > SET_LOOK[setname]
+    # Ensure any newly needed actor cards exist BEFORE applying/caching card lighting preset
+    _need_cards = len(st.get('actors') or [])
+    if _need_cards > len(CARDS):
+        get_card(_need_cards - 1)
+        _LAST_LOOK = None
+
+    # Apply lighting mood preset only when mood / set_x / overrides change (avoids rebuilding world shader per frame)
     look_spec = MOOD_OVERRIDE if MOOD_OVERRIDE else (st.get('mood') or st.get('lighting') or SET_LOOK[setname])
-    apply_lighting_preset(look_spec, set_x=sx, overrides=st.get('mood_overrides'))
+    look_ov = st.get('mood_overrides')
+    look_key = (sx, json.dumps(look_spec, sort_keys=True, default=str), json.dumps(look_ov, sort_keys=True, default=str))
+    if look_key != _LAST_LOOK:
+        apply_lighting_preset(look_spec, set_x=sx, overrides=look_ov)
+        _LAST_LOOK = look_key
 
     # Generic per-frame 3D prop transforms from story.propsAt: [x, y, z, rx, ry, rz, scale, alpha]
     PR = st.get('props') or {}
@@ -154,6 +204,27 @@ if DEMO:   # no browser export: showcase morning_crisp street, golden_hour stree
     FR = [fr['f'] for fr in FRAMES]
 
 BYF = {fr['f']: fr for fr in FRAMES}
+if not DEMO:
+    _pending = [f for f in FR if not (RESUME and os.path.exists(os.path.join(OUT, f'f{f:04d}.jpg')))]
+    _needed_sets = set()
+    for _f in _pending:
+        _fr = BYF[_f]
+        _needed_sets.add(_fr.get('set') or _fr['sid'])
+        if 'blend' in _fr:
+            _needed_sets.add(_fr['blend'].get('set') or _fr['blend']['sid'])
+    _unlinked = 0
+    for _sn in list(SETS):
+        if _sn not in _needed_sets:
+            for _o in SET_OBJS.pop(_sn, ()):
+                try:
+                    S.collection.objects.unlink(_o)
+                    _unlinked += 1
+                except RuntimeError:
+                    pass
+            SETS.pop(_sn, None)
+    if _unlinked:
+        print(f'unlinked {_unlinked} unused-set objects (active sets: {sorted(_needed_sets)}, remaining: {len(S.objects)})', flush=True)
+
 def render_to(p):
     S.render.filepath = p
     bpy.ops.render.render(write_still=True)
@@ -182,7 +253,8 @@ for f in FR:
     S.frame_set(f)
     used = apply(f, fr)
     if 'blend' in fr:     # moving dissolve between shots: render both states and mix
-        ta, tb = os.path.join(OUT, '_a.jpg'), os.path.join(OUT, '_b.jpg')
+        _pid = os.getpid()
+        ta, tb = os.path.join(OUT, f'_a_{_pid}.jpg'), os.path.join(OUT, f'_b_{_pid}.jpg')
         render_to(ta)
         used |= apply(f, fr['blend'])
         render_to(tb)
