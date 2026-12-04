@@ -1,0 +1,14 @@
+Music / SFX log - pudding_guy ("The Man Who Bought 12,000 Puddings And Never Ate One")
+All music & SFX: Mixkit Stock Music / Sound Effects Free License (commercial use, no attribution required).
+New music for this video; none reused from earlier projects (orange_juice_jackpot used Mixkit #2 / #801 / #1029; aksidente used #1072 / #138).
+
+Music:
+  - "Kidding Around" (Mixkit #9): the scheme, from the hook through the garage (0.00 to 42.05 s)
+  - "Music and Life" (Mixkit #852): mood shift on the twist "You see, he drives..." through the finale (41.85 to 68.57 s)
+
+SFX (Raw/sfx/): whooshes #1489-1492; coins #1993 #1999 #1989 #1936 #2000 #2069; key press #2841; ding #938;
+  pops #2354 #2357 #2358 #2364; laughs #414 #424 #2263; clicks #1109 #2531; wood hit #2182; boing #2894;
+  dazzle #746; jets #1579 #1588; seatbelt tone #1585; car start #1566; metal drop #835; scissors #2378;
+  paper #2379 #2380 #1104; fly #41; tick tock #1045; clapping #476; beep #988.
+
+Voice: ElevenLabs, ONE take. Silence-gap capping only (gaps > 0.5 s -> 0.40 s), no speed change, no clipped words.
