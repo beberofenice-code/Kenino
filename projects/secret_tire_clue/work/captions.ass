@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Lilita One,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H82000000,-1,0,0,0,100,100,1.2,0,1,10,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.48,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}He wiped
+Dialogue: 0,0:00:00.48,0:00:00.86,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the chalk
+Dialogue: 0,0:00:00.86,0:00:01.18,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}right off
+Dialogue: 0,0:00:01.18,0:00:02.02,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}his tire,
+Dialogue: 0,0:00:02.02,0:00:02.23,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}thought he
+Dialogue: 0,0:00:02.23,0:00:02.53,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}beat the
+Dialogue: 0,0:00:02.53,0:00:03.21,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}meter.
+Dialogue: 0,0:00:03.21,0:00:03.58,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Hours
+Dialogue: 0,0:00:03.58,0:00:04.03,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}later,
+Dialogue: 0,0:00:04.03,0:00:04.48,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the warden
+Dialogue: 0,0:00:04.48,0:00:04.82,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}checked the
+Dialogue: 0,0:00:04.82,0:00:05.34,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}wheel,
+Dialogue: 0,0:00:05.34,0:00:05.72,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}and opened
+Dialogue: 0,0:00:05.72,0:00:06.17,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}her tiny
+Dialogue: 0,0:00:06.17,0:00:06.43,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}clock
+Dialogue: 0,0:00:06.43,0:00:07.21,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}notebook.
+Dialogue: 0,0:00:07.21,0:00:07.62,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}She never
+Dialogue: 0,0:00:07.62,0:00:07.95,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}trusted
+Dialogue: 0,0:00:07.95,0:00:08.69,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}chalk.
+Dialogue: 0,0:00:08.69,0:00:09.05,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}The red
+Dialogue: 0,0:00:09.05,0:00:09.53,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}valve stem
+Dialogue: 0,0:00:09.53,0:00:10.12,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}still pointed
+Dialogue: 0,0:00:10.12,0:00:10.89,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}at three.
+Dialogue: 0,0:00:10.89,0:00:11.19,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Five
+Dialogue: 0,0:00:11.19,0:00:11.73,W,,0,0,0,,{\pos(540,1575)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}tickets!
