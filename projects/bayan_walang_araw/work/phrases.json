@@ -1,0 +1,164 @@
+{
+ "duration": 36.606688,
+ "frames30": 1098,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.41779
+  ],
+  [
+   1.56796,
+   3.32146
+  ],
+  [
+   3.58213,
+   5.68069
+  ],
+  [
+   6.07133,
+   6.66817
+  ],
+  [
+   6.84231,
+   8.23373
+  ],
+  [
+   8.61806,
+   12.0468
+  ],
+  [
+   12.3947,
+   14.1689
+  ],
+  [
+   14.3199,
+   16.1703
+  ],
+  [
+   16.5464,
+   16.8549
+  ],
+  [
+   17.0994,
+   18.6774
+  ],
+  [
+   18.9948,
+   20.6213
+  ],
+  [
+   20.8969,
+   21.6645
+  ],
+  [
+   21.956,
+   22.524
+  ],
+  [
+   22.773,
+   24.0289
+  ],
+  [
+   24.335,
+   26.6679
+  ],
+  [
+   26.8263,
+   28.0223
+  ],
+  [
+   28.3028,
+   29.8943
+  ],
+  [
+   30.1667,
+   32.8151
+  ],
+  [
+   33.101,
+   34.3364
+  ],
+  [
+   34.5754,
+   36.3723
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "The only reason is because we are all around,",
+   "s": 0.0,
+   "e": 2.08
+  },
+  {
+   "text": "We are not the one who is a little behind us,",
+   "s": 3.48,
+   "e": 4.94
+  },
+  {
+   "text": "but we are the only one who is around us.",
+   "s": 4.94,
+   "e": 5.76
+  },
+  {
+   "text": "If we are the one to end us,",
+   "s": 5.76,
+   "e": 9.94
+  },
+  {
+   "text": "we will take the opportunity to win,",
+   "s": 9.94,
+   "e": 11.4
+  },
+  {
+   "text": "which is also our adventures.",
+   "s": 12.16,
+   "e": 12.7
+  },
+  {
+   "text": "That means we need to now win,",
+   "s": 12.7,
+   "e": 13.64
+  },
+  {
+   "text": "Who's the one who is going to win?",
+   "s": 14.46,
+   "e": 15.94
+  },
+  {
+   "text": "The one who is a little behind us here,",
+   "s": 20.8,
+   "e": 21.76
+  },
+  {
+   "text": "Who's the only one who is a little behind us?",
+   "s": 21.76,
+   "e": 23.94
+  },
+  {
+   "text": "Who's the only one who is a little behind us?",
+   "s": 24.14,
+   "e": 28.2
+  },
+  {
+   "text": "those who do not live in that way,",
+   "s": 28.2,
+   "e": 29.84
+  },
+  {
+   "text": "do not have to have the same and the same.",
+   "s": 30.08,
+   "e": 32.4
+  },
+  {
+   "text": "That's why I'm here to help you.",
+   "s": 33.06,
+   "e": 34.22
+  },
+  {
+   "text": "I'm here to help you.",
+   "s": 34.46,
+   "e": 36.08
+  }
+ ]
+}

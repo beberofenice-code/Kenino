@@ -1,0 +1,24 @@
+Music / SFX log - bayan_walang_araw ("Ang Bayan na Ilang Taon Nang Walang Araw")
+All music & SFX are fresh downloads under Mixkit Stock Music / Sound Effects Free License (commercial use, no attribution required).
+Verified ZERO music reuse from prior videos:
+  - aksidente_p1 used: Mixkit #1072 ("Owies Ukulele"), #138 ("Forest Treasure")
+  - orange_juice_jackpot used: Mixkit #2/"#644" ("Upbeat Jazz" / "Comical"), #801 ("Feeling Happy"), alternate #1029
+  - isla_san_juan used: Mixkit #6 ("Fun and Games" / "Comical"), #1076/#839 ("Tears of Joy")
+
+Music (Mixkit Stock Music Free License — BRAND NEW):
+  - Mixkit #595 ("Secret Garden" — Wintry mysterious strings & storytelling bed, 0.00–30.75 s, hush under "Teka...")
+  - Mixkit #691 ("Holidays 2" — Magical winter chimes & warm uplifting mood shift for 2013 Solspeilet finale, 30.55–39.90 s)
+
+Ambience (Mixkit Sound Effects Free License):
+  - Wind in the top of the mountain (Mixkit #1267) — subtle cold valley gorge wind
+  - Campfire crackles (Mixkit #1330) — subtle cozy Kafe Sola fireplace warmth
+
+SFX (Mixkit Sound Effects Free License, Raw/sfx/):
+  - Whooshes / Swooshes: #1474, #1489, #1490, #1491, #2350
+  - Clocks / Bells / Switches / Chimes: #603, #938, #1060, #2344, #2585, #3109
+  - Magic / Sparkle / Harp / Glitter: #867, #2628, #2638
+  - Cartoon Laugh / Boing / Pops / Mechanical / Impacts: #424, #788, #2299, #2354, #2356, #2364, #2882, #2894, #3117, #3146
+
+Voice:
+  - ElevenLabs eleven_v4, voice "Peter - Engaging and Informative", ONE take only (666 characters / ~666 credits).
+  - Silence-only trimming via tools/tighten_voice.py (--speed 1.0 --keep 0.08, -58 dB threshold, 90 ms guards, zero clipped words).
