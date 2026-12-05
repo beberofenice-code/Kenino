@@ -17,6 +17,12 @@ This repo is the Ricks Clips Style Kit. Before doing anything, read these in ord
 
 Also read docs/02, docs/03, docs/05 and docs/07 as CLAUDE.md requires.
 
+## Default Video Output Specs
+
+- **Resolution:** `720×1280` (9:16 vertical 720p) — `tools/captions.py` keeps its `PlayRes 1080×1920` (`ScaledBorderAndShadow: yes`) design untouched and libass scales it proportionally to `720×1280`.
+- **Duration:** `35 seconds` (target `33–37 s`, `~85–95` spoken words).
+- **Frame Rate:** `30 FPS` constant frame rate (`1,050` frames for 35 s, `0–1049`; locked CFR in FFmpeg via `-framerate 30` input and `-r 30 -fps_mode cfr` output).
+
 ## MANDATORY VISUAL STANDARD: Realistic PBR 3D World + Thick-Outlined Cartoon Characters
 
 **Flat solid-color blockouts are PERMANENTLY BANNED.** Every new short MUST pair crisp thick-outlined 2D `characters/rick.js` characters with semi-realistic, cinematic Blender 4.2+ EEVEE Next 3D environments:
@@ -106,4 +112,4 @@ It never produces the final video.
   falls back to silence alignment).
 - Playwright: a global install works: `ln -sfn "$(npm root -g)/playwright" node_modules/playwright` (or `npm i`).
 - Blender 4.2 names EEVEE Next `BLENDER_EEVEE_NEXT`; `blender/parts/a_lib.py` targets `BLENDER_EEVEE_NEXT` first with `BLENDER_EEVEE` fallback for 4.3+/5.0, using zero deprecated 3.x/4.1 properties.
-- An EEVEE Next 1080×1920 still with raytracing + AO renders in ~1–3 minutes on CPU (seconds on GPU).
+- Default render resolution is `720×1280` at `30 FPS` CFR (`1,050` frames for 35 s); for reference, an EEVEE Next `1080×1920` still with raytracing + AO rendered in ~1–3 minutes on CPU (seconds on GPU).

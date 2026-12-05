@@ -43,7 +43,7 @@ Why Perfect Railroads Don't Work (24M), Job Nobody Wants in Japan (16M), Why Sai
 
 - Tone: **energetic but grounded**. Not fully comedic like Ricks. The voice is mid-range, not cartoony or high-pitched.
 - **Controversy and numbers drive comments**: "he sold it *twice*", money figures, a moral grey zone people argue about.
-- Length: 45–65 s is the sweet spot. Longer is fine when the story needs it, but every extra second needs higher retention.
+- Length: **35 s** default (target **33–37 s**, **~85–95 spoken words**). Longer is fine when the story needs it, but every extra second needs higher retention.
   Cut 10–15 s if the middle drags.
 - Explain *how* things started (how the rivals became rivals, how the trick began).
 - Don't let the ending drag. Land the final image and cut.

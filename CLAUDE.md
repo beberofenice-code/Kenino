@@ -3,7 +3,8 @@
 **RULEBOOK.md is mandatory: follow it 100% of the time unless the user explicitly says otherwise, and tick its PRE-DELIVERY CHECKLIST before anything ships.**
 
 Read RULEBOOK.md, then docs/01, docs/05 and docs/07 (the measured 19-video Ricks study) before doing anything.
-**Before any full render, run `python3 tools/study/qa_motion.py <preview.mp4>` and fix it until it passes.** Then:
+**Before any full render, run `python3 tools/study/qa_motion.py <preview.mp4>` and fix it until it passes.**
+**Default video output specs:** `720x1280` (9:16 vertical 720p), `35 seconds` (target 33–37 s, ~85–95 spoken words), `30 FPS` constant frame rate (`1,050` frames for 35 s, `0-1049`; locked CFR in FFmpeg via `-r 30 -fps_mode cfr`). Then:
 
 1. **Style is locked.** Every character uses characters/rick.js in the approved Ricks-style look. Compare against
    reference/ricks-study/ before showing anything. Never fall back to the kit's default characters.

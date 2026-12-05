@@ -27,7 +27,7 @@ his video. The longest still moment is **under half a second**.
 
 | Metric | Ricks median (range) | Target |
 |---|---|---|
-| Length | 60.5 s (39–66) | 40–65 s |
+| Length | 60.5 s (39–66) | 35 s (33–37 s, ~85–95 words) |
 | Frames with ANY motion (camera or local) | **96.6%** (88.7–99.9) | ≥ 96% |
 | Frames with local (non-camera) motion | **94.6%** (84–99.6) | ≥ 94% |
 | Frames with camera motion | 83.5% (71–94) | ≥ 83% |

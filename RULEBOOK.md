@@ -6,6 +6,11 @@ and every correction made along the way. Evidence and numbers: docs/07. If a rul
 
 Every video must pass the **PRE-DELIVERY CHECKLIST** at the bottom before anything goes to the render PC.
 
+## Default Video Output Specs
+- **Resolution:** `720x1280` (9:16 vertical 720p)
+- **Duration:** `35 seconds` (target 33–37 s, ~85–95 spoken words)
+- **Frame Rate:** `30 FPS` constant frame rate (`1,050` frames for 35 s, `0-1049`; locked CFR in FFmpeg via `-r 30 -fps_mode cfr`)
+
 ---
 
 ## A. IDEA AND TITLE (this decides 4M vs 32M, not the craft)
@@ -23,7 +28,7 @@ Every video must pass the **PRE-DELIVERY CHECKLIST** at the bottom before anythi
 5. **Hook (sentence 1, about 3 s, 8–20 words)** uses one formula: action + absurd detail / paradox / "you" challenge / rule-legend. It must pass the triple hook: context, lean, snapback (docs/03).
 6. Skeleton: hook → "You see," context → the hero gets mocked in short quoted joke lines → time-marker escalation → a "Wait, …?" beat → twist → "You see," + one everyday analogy → final physical image that calls back to the hook. **No CTA.**
 7. A joke about every 10 s (hyperbolic comparisons). Present tense. Use "you" where possible. Specific numbers everywhere.
-8. 145–250 words, about 3.7 words/s, 40–65 s (longer only if the story truly needs it).
+8. Default **35 s** (target **33–37 s**, **~85–95 spoken words**; `1,050` frames at 30 FPS CFR). Longer only if the story truly needs it.
 9. **Every clause must be actable**: a verb a character can do or a thing the camera can show. Rewrite abstract sentences.
 10. Explain how the conflict started. Never let the ending drag.
 11. Use v3 audio tags for expressiveness ([excited], [whispers], [amazed], questions). Aim for a lively, ~12-semitone delivery, not a monotone.
@@ -112,6 +117,7 @@ Every video must pass the **PRE-DELIVERY CHECKLIST** at the bottom before anythi
 - [ ] `python3 tools/study/qa_motion.py preview.mp4` → **PASS** (≥ 95% moving, ≤ 4.5% dead, longest dead ≤ 0.7 s, moving area ≥ 30%, composition change ≤ 2.2 s, ≤ 2 hard cuts)
 - [ ] Audio: one voice take, compressed, music ~20 dB under, ~8 SFX per 10 s at ~-12 dB, -14 LUFS, no clipped words
 - [ ] Ending = spectacle + reaction/sign, cut ~0.3 s after the last word
+- [ ] Output specs: `720x1280` (9:16 vertical 720p), `35 s` default (target 33–37 s, ~85–95 spoken words), `30 FPS` CFR (`1,050` frames for 35 s, locked CFR in FFmpeg)
 - [ ] Output named so nothing old is overwritten
 
 ## 48. Nothing ships without the full gate
