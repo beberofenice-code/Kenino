@@ -1,6 +1,6 @@
 # Pipeline: idea → uploaded Short
 
-Video specs: 1080x1920, 30 fps. Frames are rendered by three.js in a browser (headless). Characters are 2D canvas
+Video specs: 720x1280 (9:16 vertical 720p), 35 s (target 33–37 s, ~85–95 spoken words), 30 fps CFR (1,050 frames for 35 s, locked CFR in FFmpeg). Frames are rendered by three.js in a browser (headless). Characters are 2D canvas
 "cards" (600x1000 design, soles at y=975, card height 2.25 m) standing in a 3D world with ink, depth-of-field and grade passes.
 
 ## PC folders (example layout)

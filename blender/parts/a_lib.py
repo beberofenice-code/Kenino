@@ -6,7 +6,7 @@
 # camera plans drop straight in. Only the characters are 2D cards; everything else is real 3D.
 #
 # Run (after build.py):
-#   blender -b -P scene.py -- --data data --out frames --frames 0-449 \
+#   blender -b -P scene.py -- --data data --out frames --frames 0-1049 \
 #       [--engine EEVEE|CYCLES|WORKBENCH] [--scale 1.0] [--samples 16] \
 #       [--mood morning_crisp|golden_hour|moody_interior] [--dof 1|0] [--bloom 1|0] [--resume]
 # Demo:
@@ -26,7 +26,7 @@ SAMPLES = int(arg('--samples', '16'))
 MOOD_OVERRIDE = arg('--mood', '').strip()
 USE_DOF = arg('--dof', '1') not in ('0', 'false', 'False', 'no')
 USE_BLOOM = arg('--bloom', '1') not in ('0', 'false', 'False', 'no')
-spec = arg('--frames', '0-449')
+spec = arg('--frames', '0-1049')
 FR = []
 for part in spec.split(','):
     part = part.strip()
@@ -57,9 +57,10 @@ for _cand in (_HERE, os.path.dirname(_HERE), os.path.dirname(os.path.dirname(_HE
 bpy.ops.wm.read_factory_settings(use_empty=True)
 S = bpy.context.scene
 S.render.resolution_x, S.render.resolution_y = (
-    (int(1080 * SCALE), int(1920 * SCALE)) if ASPECT == '9:16' else (int(1920 * SCALE), int(1080 * SCALE))
+    (int(720 * SCALE), int(1280 * SCALE)) if ASPECT == '9:16' else (int(1280 * SCALE), int(720 * SCALE))
 )
 S.render.fps = 30
+S.render.fps_base = 1.0
 S.render.image_settings.file_format = 'JPEG'
 S.render.image_settings.quality = 95
 

@@ -1,6 +1,6 @@
-// GPU render on Windows: node render_pc.mjs frames 0-2994
+// GPU render on Windows: node render_pc.mjs frames 0-1049
 import { chromium } from 'playwright'; import http from 'http'; import fs from 'fs'; import path from 'path';
-const [,, outdir = 'frames', spec = '0-2994'] = process.argv;
+const [,, outdir = 'frames', spec = '0-1049'] = process.argv;
 fs.mkdirSync(outdir, { recursive: true });
 const [a, b] = spec.split('-').map(Number); const frames = []; for (let f = a; f <= b; f++) frames.push(f);
 const root = path.resolve('web');
@@ -12,7 +12,7 @@ let br = null;
 try { br = await chromium.launch({ channel: 'msedge', args: ARGS }); console.log('Using Microsoft Edge'); } catch (e) { console.log('Edge not available, trying Brave...'); }
 for (const p of BRAVE) { if (br) break; if (fs.existsSync(p)) { try { br = await chromium.launch({ executablePath: p, args: ARGS }); console.log('Using Brave'); } catch (e) {} } }
 if (!br) br = await chromium.launch({ args: ARGS });
-const pg = await br.newPage({ viewport: { width: 1080, height: 1920 } });
+const pg = await br.newPage({ viewport: { width: 720, height: 1280 } });
 pg.on('pageerror', e => console.log('ERR', e.message));
 await pg.goto(`http://localhost:${srv.address().port}/index.html`);
 await pg.waitForFunction(() => window.ready, null, { timeout: 180000 });

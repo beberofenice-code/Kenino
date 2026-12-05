@@ -24,7 +24,8 @@ Renders showcase stills (`morning_crisp` street, `golden_hour` street with glowi
 - `--engine EEVEE|CYCLES|WORKBENCH` (default `EEVEE` → `BLENDER_EEVEE_NEXT` in Blender 4.2, `BLENDER_EEVEE` in 4.3+)
 - `--mood morning_crisp|golden_hour|moody_interior` (optional lighting mood override)
 - `--samples 16` (EEVEE TAA render samples)
-- `--scale 1.0` (resolution multiplier on 1080×1920 for `9:16` or 1920×1080 for `16:9`)
+- `--scale 1.0` (resolution multiplier on 720×1280 for `9:16` or 1280×720 for `16:9`)
+- `--frames 0-1049` (default `1,050` frames = `35 s` at `30 FPS` CFR; target `33–37 s`, `~85–95` spoken words)
 - `--dof 1|0` (Camera Depth of Field, default `1`)
 - `--bloom 1|0` (Compositor `FOG_GLOW` glare, default `1`)
 - `--ink 0.25` (world accent ink multiplier for legacy props; PBR props default to `ink=0`)
@@ -35,4 +36,4 @@ Renders showcase stills (`morning_crisp` street, `golden_hour` street with glowi
 2. `node export.mjs data` (needs Node + `npm i playwright`).
 3. Build your dense PBR sets in `projects/<slug>/blender/d_sets.py` with the same `set` names and X offsets as your story (at least one lighting/time-of-day shift).
 4. `python3 blender/build.py scene.py projects/<slug>/blender/d_sets.py`, then run Blender (`--engine EEVEE --samples 16 --resume`).
-5. Finish with ffmpeg + bold 1–2 word lower-safe-zone captions (`python3 tools/captions.py work/words.json captions.ass`) + sound mix.
+5. Finish with ffmpeg (locked `30 FPS` CFR via `-framerate 30 ... -r 30 -fps_mode cfr`) + bold 1–2 word lower-safe-zone captions (`python3 tools/captions.py work/words.json captions.ass`) + sound mix.
