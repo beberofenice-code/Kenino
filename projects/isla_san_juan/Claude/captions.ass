@@ -1,0 +1,81 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Lilita One,98,&H00FFFFFF,&H00FFFFFF,&H00000000,&H82000000,-1,0,0,0,100,100,1.2,0,1,10,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.30,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Noong
+Dialogue: 0,0:00:00.30,0:00:03.18,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}1734,
+Dialogue: 0,0:00:03.18,0:00:03.72,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}binura ng
+Dialogue: 0,0:00:03.72,0:00:04.00,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}isang
+Dialogue: 0,0:00:04.00,0:00:04.52,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}pari ang
+Dialogue: 0,0:00:04.52,0:00:04.96,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}islang
+Dialogue: 0,0:00:04.96,0:00:05.60,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}mas malaki
+Dialogue: 0,0:00:05.60,0:00:06.16,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}sa Bohol
+Dialogue: 0,0:00:06.16,0:00:06.34,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}sa
+Dialogue: 0,0:00:06.34,0:00:07.39,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Pilipinas.
+Dialogue: 0,0:00:07.39,0:00:08.00,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Pero walang
+Dialogue: 0,0:00:08.00,0:00:09.00,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}lumubog!
+Dialogue: 0,0:00:09.00,0:00:09.83,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Kita mo,
+Dialogue: 0,0:00:09.83,0:00:10.18,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}halos
+Dialogue: 0,0:00:10.18,0:00:10.62,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}dalawang
+Dialogue: 0,0:00:10.62,0:00:11.18,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}daang taon
+Dialogue: 0,0:00:11.18,0:00:11.64,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}nang nasa
+Dialogue: 0,0:00:11.64,0:00:12.18,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}mapa ang
+Dialogue: 0,0:00:12.18,0:00:12.70,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Isla de
+Dialogue: 0,0:00:12.70,0:00:13.56,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}San Juan.
+Dialogue: 0,0:00:13.56,0:00:14.04,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Kinopya ng
+Dialogue: 0,0:00:14.04,0:00:14.95,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Espanya,
+Dialogue: 0,0:00:14.95,0:00:15.66,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Pransya,
+Dialogue: 0,0:00:15.66,0:00:15.80,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}at
+Dialogue: 0,0:00:15.80,0:00:16.76,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Britanya
+Dialogue: 0,0:00:16.76,0:00:17.28,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}pati tangkad
+Dialogue: 0,0:00:17.28,0:00:17.76,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}ng tao
+Dialogue: 0,0:00:17.76,0:00:18.32,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}roon,
+Dialogue: 0,0:00:18.32,0:00:19.44,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}inimbento!
+Dialogue: 0,0:00:19.44,0:00:20.12,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Tinawanan si
+Dialogue: 0,0:00:20.12,0:00:20.48,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Padre
+Dialogue: 0,0:00:20.48,0:00:21.37,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Velarde:
+Dialogue: 0,0:00:21.37,0:00:21.66,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}"Gising,
+Dialogue: 0,0:00:21.66,0:00:22.44,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}pari!
+Dialogue: 0,0:00:22.44,0:00:23.02,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Nasa tatlong
+Dialogue: 0,0:00:23.02,0:00:23.26,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}libro
+Dialogue: 0,0:00:23.26,0:00:24.02,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}'yan!"
+Dialogue: 0,0:00:24.02,0:00:24.71,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Teka...
+Dialogue: 0,0:00:24.71,0:00:24.98,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}saan
+Dialogue: 0,0:00:24.98,0:00:25.84,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}napunta?
+Dialogue: 0,0:00:25.84,0:00:26.48,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Pinasuyod
+Dialogue: 0,0:00:26.48,0:00:26.76,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}niya ang
+Dialogue: 0,0:00:26.76,0:00:27.32,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}dagat ng
+Dialogue: 0,0:00:27.32,0:00:28.21,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Mindanao.
+Dialogue: 0,0:00:28.21,0:00:28.46,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Walang
+Dialogue: 0,0:00:28.46,0:00:29.21,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}isla.
+Dialogue: 0,0:00:29.21,0:00:29.48,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Walang
+Dialogue: 0,0:00:29.48,0:00:30.21,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}puno.
+Dialogue: 0,0:00:30.21,0:00:30.78,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Puro alon
+Dialogue: 0,0:00:30.78,0:00:31.45,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}lang!
+Dialogue: 0,0:00:31.45,0:00:31.76,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Parang
+Dialogue: 0,0:00:31.76,0:00:32.26,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}kaklaseng
+Dialogue: 0,0:00:32.26,0:00:32.90,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}nangongopya ng
+Dialogue: 0,0:00:32.90,0:00:33.73,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}exam
+Dialogue: 0,0:00:33.73,0:00:34.36,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}isang typo
+Dialogue: 0,0:00:34.36,0:00:34.62,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}noong
+Dialogue: 0,0:00:34.62,0:00:36.74,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}1601,
+Dialogue: 0,0:00:36.74,0:00:37.32,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}kinopya ng
+Dialogue: 0,0:00:37.32,0:00:37.74,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}buong
+Dialogue: 0,0:00:37.74,0:00:38.67,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Europa!
+Dialogue: 0,0:00:38.67,0:00:39.40,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Malamang,
+Dialogue: 0,0:00:39.40,0:00:39.98,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Siargao lang
+Dialogue: 0,0:00:39.98,0:00:40.60,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}'yon.
+Dialogue: 0,0:00:40.60,0:00:40.88,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Isang
+Dialogue: 0,0:00:40.88,0:00:41.46,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}hagod ng
+Dialogue: 0,0:00:41.46,0:00:42.28,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}pambura...
+Dialogue: 0,0:00:42.28,0:00:43.00,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}naglaho
+Dialogue: 0,0:00:43.00,0:00:43.50,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}ang buong
+Dialogue: 0,0:00:43.50,0:00:44.16,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}isla.

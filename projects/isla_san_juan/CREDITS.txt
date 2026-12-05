@@ -1,0 +1,25 @@
+Music / SFX log - isla_san_juan ("Ang Isla sa Pilipinas na Biglang Nawala sa Mapa")
+All music & SFX are fresh downloads under Mixkit Stock Music / Sound Effects Free License (commercial use, no attribution required).
+Verified ZERO music reuse from prior videos:
+  - aksidente_p1 used: Mixkit #1072 ("Owies Ukulele"), #138 ("Forest Treasure")
+  - orange_juice_jackpot used: Mixkit #2 ("Upbeat Jazz"), #801 ("Feeling Happy") (alternate #1029)
+
+Music (Mixkit Stock Music Free License — BRAND NEW):
+  - Mixkit #6 ("Comical" — Stealth / playful mystery bed, 0.00–38.65 s, subtle hush under "Teka...")
+  - Mixkit #1076 ("Tears of Joy" — Uplifting lighthearted acoustic mood shift for Siargao golden-hour finale, 38.45–44.40 s)
+
+Ambience (Mixkit Sound Effects Free License):
+  - Sea waves with birds loop (Mixkit #1208) — subtle bed under Mindanao expedition & sunset pier
+  - Wooden ship on the sea (Mixkit #1181) — subtle deck creak/sea bed under galleon shots
+
+SFX (Mixkit Sound Effects Free License, Raw/sfx/):
+  - Whooshes: #1489, #1490, #1491, #1492
+  - Paper / Page / Quill / Crumple: #1104, #2379, #2380, #2385, #2996
+  - Water / Splash / Wave: #1190, #1194
+  - Cartoon Laugh / Boing / Fail / Pop: #2364, #414, #424, #473, #744, #2354, #2357, #2358
+  - Dings / Chimes / Sparkle / Vanish / Fanfare: #938, #2864, #3060, #600, #269
+  - Ticks / Thuds: #1109, #2531, #2841
+
+Voice:
+  - ElevenLabs eleven_v4, voice "Peter - Engaging and Informative", ONE take only (670 characters / ~670 credits).
+  - Silence-only trimming via tools/tighten_voice.py (--speed 1.0 --keep 0.08, -58 dB threshold, 90 ms guards, zero clipped words).
