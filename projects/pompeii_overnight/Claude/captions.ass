@@ -1,0 +1,81 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Lilita One,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H82000000,-1,0,0,0,100,100,1.2,0,1,10,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.58,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}In 79
+Dialogue: 0,0:00:00.58,0:00:01.54,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}AD,
+Dialogue: 0,0:00:01.86,0:00:02.26,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a Roman
+Dialogue: 0,0:00:02.26,0:00:02.66,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}city
+Dialogue: 0,0:00:02.66,0:00:02.96,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}of
+Dialogue: 0,0:00:02.96,0:00:03.90,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}11,000
+Dialogue: 0,0:00:03.90,0:00:04.34,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}people
+Dialogue: 0,0:00:04.34,0:00:04.70,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}vanished
+Dialogue: 0,0:00:04.70,0:00:05.54,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}overnight,
+Dialogue: 0,0:00:06.06,0:00:06.50,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}with bread
+Dialogue: 0,0:00:06.50,0:00:07.06,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}still
+Dialogue: 0,0:00:07.06,0:00:07.66,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}baking in
+Dialogue: 0,0:00:07.66,0:00:08.08,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the oven.
+Dialogue: 0,0:00:08.54,0:00:09.10,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}You see,
+Dialogue: 0,0:00:09.10,0:00:09.60,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Pompeii
+Dialogue: 0,0:00:09.60,0:00:10.16,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}sat under
+Dialogue: 0,0:00:10.16,0:00:11.16,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Vesuvius,
+Dialogue: 0,0:00:11.16,0:00:11.48,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a green
+Dialogue: 0,0:00:11.48,0:00:11.88,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}mountain
+Dialogue: 0,0:00:11.88,0:00:12.50,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}covered
+Dialogue: 0,0:00:12.50,0:00:12.72,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}in
+Dialogue: 0,0:00:12.72,0:00:13.30,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}vineyards.
+Dialogue: 0,0:00:13.62,0:00:14.18,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Nobody knew
+Dialogue: 0,0:00:14.18,0:00:14.50,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}it was
+Dialogue: 0,0:00:14.50,0:00:14.96,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a volcano.
+Dialogue: 0,0:00:15.50,0:00:15.78,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}When the
+Dialogue: 0,0:00:15.78,0:00:16.38,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}ground shook,
+Dialogue: 0,0:00:16.68,0:00:17.20,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}locals just
+Dialogue: 0,0:00:17.20,0:00:17.48,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}shrugged.
+Dialogue: 0,0:00:18.10,0:00:18.40,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Again,
+Dialogue: 0,0:00:18.76,0:00:19.14,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}pass the
+Dialogue: 0,0:00:19.14,0:00:19.44,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}wine.
+Dialogue: 0,0:00:19.94,0:00:20.16,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Then at
+Dialogue: 0,0:00:20.16,0:00:20.98,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}lunchtime,
+Dialogue: 0,0:00:20.98,0:00:21.58,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the mountain's
+Dialogue: 0,0:00:21.58,0:00:21.82,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}top
+Dialogue: 0,0:00:21.82,0:00:22.62,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}exploded.
+Dialogue: 0,0:00:23.24,0:00:23.64,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Ash fell
+Dialogue: 0,0:00:23.64,0:00:24.24,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}like grey
+Dialogue: 0,0:00:24.24,0:00:25.04,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}snow,
+Dialogue: 0,0:00:25.04,0:00:25.34,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}six
+Dialogue: 0,0:00:25.34,0:00:25.86,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}inches
+Dialogue: 0,0:00:25.86,0:00:26.56,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}an hour.
+Dialogue: 0,0:00:26.92,0:00:27.44,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Wait,
+Dialogue: 0,0:00:27.44,0:00:28.08,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}why didn't
+Dialogue: 0,0:00:28.08,0:00:28.66,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}everyone run?
+Dialogue: 0,0:00:28.66,0:00:29.30,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Many
+Dialogue: 0,0:00:29.30,0:00:29.70,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}hid
+Dialogue: 0,0:00:29.70,0:00:30.12,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}indoors,
+Dialogue: 0,0:00:30.48,0:00:30.84,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}waiting it
+Dialogue: 0,0:00:30.84,0:00:31.10,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}out.
+Dialogue: 0,0:00:31.48,0:00:31.94,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Then at
+Dialogue: 0,0:00:31.94,0:00:32.30,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}dawn,
+Dialogue: 0,0:00:32.68,0:00:33.24,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a scorching
+Dialogue: 0,0:00:33.24,0:00:33.62,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}cloud
+Dialogue: 0,0:00:33.62,0:00:34.04,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}raced
+Dialogue: 0,0:00:34.04,0:00:34.50,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}down the
+Dialogue: 0,0:00:34.50,0:00:35.16,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}slope faster
+Dialogue: 0,0:00:35.16,0:00:35.62,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}than a
+Dialogue: 0,0:00:35.62,0:00:35.96,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}car.
+Dialogue: 0,0:00:36.40,0:00:36.74,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}17
+Dialogue: 0,0:00:36.74,0:00:37.28,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}centuries
+Dialogue: 0,0:00:37.28,0:00:38.28,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}later,
+Dialogue: 0,0:00:38.28,0:00:38.80,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}diggers broke
+Dialogue: 0,0:00:38.80,0:00:39.46,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}in and
+Dialogue: 0,0:00:39.46,0:00:40.10,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}found 81
+Dialogue: 0,0:00:40.10,0:00:41.00,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}loaves
+Dialogue: 0,0:00:41.00,0:00:41.66,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}still in
+Dialogue: 0,0:00:41.66,0:00:42.08,W,,0,0,0,,{\pos(540,1380)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the oven.

@@ -1,0 +1,27 @@
+Music / SFX log - pompeii_overnight ("The City That Disappeared Overnight — What happened to Pompeii.")
+All music & SFX are fresh downloads under Mixkit Stock Music / Sound Effects Free License (commercial use, no attribution required).
+Verified ZERO music reuse from prior videos:
+  - aksidente_p1 used: Mixkit #1072 ("Owies Ukulele"), #138 ("Forest Treasure")
+  - orange_juice_jackpot used: Mixkit #2 ("Upbeat Jazz"), #801 ("Feeling Happy") (alternate #1029)
+  - isla_san_juan used: Mixkit #6 ("Comical"), #1076 ("Tears of Joy")
+
+Music (Mixkit Stock Music Free License — BRAND NEW):
+  - Mixkit #613 ("Sicilian Coffee" by Eugenio Mininni — warm Italian acoustic bed, 0.00–21.85 s)
+  - Mixkit #871 ("Fright Night" by Michael Ramir C. — dramatic suspense shift at eruption & dawn surge, 21.75–36.50 s)
+  - Mixkit #688 ("Classical vibes 5" by Grigoriy Nuzhny — warm orchestral strings for 1748 81-loaves finale, 36.35–42.33 s)
+
+Ambience (Mixkit Sound Effects Free License):
+  - Restaurant/tavern crowd talking ambience (Mixkit #444) — subtle street bed under sunny Pompeii
+  - Campfire crackles (Mixkit #1330) — bakery hearth oven fire & indoor shelter crackle
+  - Wind blowing ambience (Mixkit #2658) — ash fall & dawn pyroclastic storm wind
+
+SFX (Mixkit Sound Effects Free License, Raw/sfx/):
+  - Whooshes: #1489, #1490, #1491, #1492, #1471
+  - Explosions & Tremors: #1686, #1704, #2782, #2395, #1343, #1345
+  - Rocks & Collapse: #400, #1272, #1528, #2958, #833, #2182
+  - Cartoon Pops / Sparkles / Bells / Vanish: #2358, #2354, #2357, #2364, #2350, #3062, #938, #600, #586, #270
+  - Crowd Laugh / Wine Pour / Fast Car Pass: #424, #125, #1538
+
+Voice:
+  - ElevenLabs eleven_v4, voice "Peter - Engaging and Informative" (xjSY1jlib9TWNUuScrNW), ONE take only (705 characters / 705 credits).
+  - Silence-only trimming via tools/tighten_voice.py (--speed 1.0 --keep 0.09, -58 dB threshold, zero clipped words).

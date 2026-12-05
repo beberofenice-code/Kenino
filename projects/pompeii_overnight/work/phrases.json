@@ -1,0 +1,216 @@
+{
+ "duration": 42.38475,
+ "frames30": 1272,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.75621
+  ],
+  [
+   1.93081,
+   5.77775
+  ],
+  [
+   6.13158,
+   8.17856
+  ],
+  [
+   8.55192,
+   8.95954
+  ],
+  [
+   9.14029,
+   11.0425
+  ],
+  [
+   11.2153,
+   13.3423
+  ],
+  [
+   13.644,
+   15.1937
+  ],
+  [
+   15.5657,
+   16.5257
+  ],
+  [
+   16.684,
+   17.7048
+  ],
+  [
+   18.0457,
+   18.5289
+  ],
+  [
+   18.8182,
+   19.548
+  ],
+  [
+   19.8748,
+   22.8377
+  ],
+  [
+   23.1583,
+   24.87
+  ],
+  [
+   25.1161,
+   26.6773
+  ],
+  [
+   27.011,
+   27.2819
+  ],
+  [
+   27.5719,
+   28.8645
+  ],
+  [
+   29.1978,
+   31.1427
+  ],
+  [
+   31.4719,
+   32.4684
+  ],
+  [
+   32.6622,
+   34.9451
+  ],
+  [
+   35.0674,
+   36.0619
+  ],
+  [
+   36.3878,
+   39.2564
+  ],
+  [
+   39.4292,
+   39.8518
+  ],
+  [
+   39.977,
+   42.1378
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "In 79 AD,",
+   "s": 0.0,
+   "e": 1.44
+  },
+  {
+   "text": "a Roman city of 11 ,000 people vanished overnight,",
+   "s": 1.86,
+   "e": 5.44
+  },
+  {
+   "text": "with bread still baking in the oven.",
+   "s": 6.06,
+   "e": 7.98
+  },
+  {
+   "text": "You see,",
+   "s": 8.54,
+   "e": 8.78
+  },
+  {
+   "text": "Pompeii sat under Vesuvius,",
+   "s": 9.1,
+   "e": 10.84
+  },
+  {
+   "text": "a green mountain covered in vineyards.",
+   "s": 11.16,
+   "e": 13.2
+  },
+  {
+   "text": "Nobody knew it was a volcano,",
+   "s": 13.62,
+   "e": 14.86
+  },
+  {
+   "text": "when the ground shook,",
+   "s": 15.5,
+   "e": 16.28
+  },
+  {
+   "text": "locals just shrugged.",
+   "s": 16.8,
+   "e": 17.38
+  },
+  {
+   "text": "Again,",
+   "s": 18.1,
+   "e": 18.3
+  },
+  {
+   "text": "past the wine.",
+   "s": 18.76,
+   "e": 19.34
+  },
+  {
+   "text": "Then at lunchtime,",
+   "s": 19.94,
+   "e": 20.72
+  },
+  {
+   "text": "the mountain's top exploded.",
+   "s": 20.98,
+   "e": 22.52
+  },
+  {
+   "text": "Ash fell like gray snow,",
+   "s": 23.24,
+   "e": 24.68
+  },
+  {
+   "text": "six inches an hour.",
+   "s": 25.04,
+   "e": 26.46
+  },
+  {
+   "text": "Wait,",
+   "s": 26.92,
+   "e": 27.1
+  },
+  {
+   "text": "why didn't everyone run?",
+   "s": 27.44,
+   "e": 28.66
+  },
+  {
+   "text": "Many hid indoors,",
+   "s": 28.66,
+   "e": 30.02
+  },
+  {
+   "text": "waiting it out.",
+   "s": 30.48,
+   "e": 31.0
+  },
+  {
+   "text": "Then at dawn,",
+   "s": 31.68,
+   "e": 32.2
+  },
+  {
+   "text": "a scorching cloud raced down the slope faster than a car.",
+   "s": 32.68,
+   "e": 35.86
+  },
+  {
+   "text": "17 centuries later,",
+   "s": 36.74,
+   "e": 37.98
+  },
+  {
+   "text": "diggers broke in and found 81 loaves still in the oven.",
+   "s": 38.28,
+   "e": 41.98
+  }
+ ]
+}

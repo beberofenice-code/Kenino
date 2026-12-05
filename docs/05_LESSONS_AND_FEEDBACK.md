@@ -52,3 +52,6 @@ Every mistake that has already happened once, so it never happens twice.
 - **Skipping the gate.** "Go" means run the checklist first, then ship.
 - **EEVEE "Shadow buffer full".** Too many shadow-casting lamps on a 6 GB GPU. Raise `shadow_pool_size`, halve `shadow_resolution_scale`,
   and let only key lights cast shadows.
+- **EEVEE Next 2-sample raytracing speckles & CPU RAM bloat.** Leaving `use_raytracing=True` at `samples=2` produces glossy firefly speckles on cars/chrome and spikes CPU Mesa/llvmpipe RAM to ~3.5 GB. Setting `use_raytracing=False`, `shadow_ray_count=1`, `shadow_step_count=3`, `shadow_resolution_scale=0.5`, and `ao.samples=2` removes speckles, drops per-worker RAM to ~200 MB (~16x lower), and renders ~26% faster with identical shading.
+- **Moving-prop / camera easing desync.** Moving a vehicle with linear `u` while the tracking camera uses `ricksEase(u)` makes the rider/car slip across frame mid-shot. Match moving vehicles, passengers, and trailing FX to `ricksEase(u)`.
+- **Headless process cleanup.** Never run `pkill -f "blender -b"` (can match and kill your own shell); use exact-name `pkill -x blender` instead.
